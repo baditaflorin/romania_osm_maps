@@ -122,11 +122,13 @@
   "lat": 46.1457657,
   "lon": 25.8602501,
   "tags": {
+   "access": "no",
    "amenity": "drinking_water",
    "description": "salty",
+   "description:hu": "zárva",
    "fee": "no",
    "name": "Izvor mineral",
-   "name:hu": "Ilona-forrás;Rezső-forrás"
+   "name:hu": "Szent Ilona-forrás (hajdani Rezső forrás)"
   }
  },
  {
@@ -206,6 +208,19 @@
  },
  {
   "type": "node",
+  "id": 356724603,
+  "lat": 43.8457315,
+  "lon": 28.5969867,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "name": "Blues House Bar",
+   "operator": "Blues House Bar",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
   "id": 370098767,
   "lat": 45.6125323,
   "lon": 25.589758,
@@ -250,7 +265,9 @@
   "lon": 23.908932,
   "tags": {
    "amenity": "drinking_water",
-   "name": "Apă potabilă"
+   "fountain": "bubbler",
+   "name": "Apă potabilă",
+   "opening_hours": "off \"Out of order\""
   }
  },
  {
@@ -266,8 +283,8 @@
  {
   "type": "node",
   "id": 387463612,
-  "lat": 45.7645404,
-  "lon": 21.2175716,
+  "lat": 45.7645909,
+  "lon": 21.2175474,
   "tags": {
    "amenity": "drinking_water",
    "check_date": "2022-02-12",
@@ -301,8 +318,8 @@
  {
   "type": "node",
   "id": 413575629,
-  "lat": 46.0010395,
-  "lon": 26.1375352,
+  "lat": 46.0010032,
+  "lon": 26.1375768,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -315,17 +332,6 @@
   "tags": {
    "amenity": "drinking_water",
    "name": "jgheab"
-  }
- },
- {
-  "type": "node",
-  "id": 417670215,
-  "lat": 46.0933793,
-  "lon": 25.6569724,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Borvíz",
-   "natural": "spring"
   }
  },
  {
@@ -420,7 +426,8 @@
   "lat": 47.6714978,
   "lon": 23.7229622,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "description:hu": "ásványvíz"
   }
  },
  {
@@ -430,20 +437,9 @@
   "lon": 25.3853102,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2025-07-22",
+   "fountain": "drinking",
    "name": "Izvor amenajat"
-  }
- },
- {
-  "type": "node",
-  "id": 479452671,
-  "lat": 46.3836502,
-  "lon": 21.3089352,
-  "tags": {
-   "addr:city": "Macea",
-   "addr:country": "RO",
-   "addr:postcode": "317210",
-   "amenity": "drinking_water",
-   "name": "Heleșteu Castel Cernovici"
   }
  },
  {
@@ -453,6 +449,8 @@
   "lon": 25.5961642,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2025-06-25",
+   "fountain": "bubbler",
    "name": "Cișmea"
   }
  },
@@ -479,10 +477,11 @@
  {
   "type": "node",
   "id": 506463614,
-  "lat": 45.6454734,
-  "lon": 25.5890832,
+  "lat": 45.6453935,
+  "lon": 25.5893519,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -496,21 +495,12 @@
  },
  {
   "type": "node",
-  "id": 506465878,
-  "lat": 45.6440633,
-  "lon": 25.5980182,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Cișmea"
-  }
- },
- {
-  "type": "node",
   "id": 506466804,
   "lat": 45.6397697,
   "lon": 25.5947921,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2026-07-10",
    "name": "Apeductul Christian Kertsch",
    "natural": "spring"
   }
@@ -558,6 +548,7 @@
   "lon": 25.5913102,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2026-07-09",
    "name": "Cișmea"
   }
  },
@@ -584,20 +575,12 @@
  },
  {
   "type": "node",
-  "id": 739755450,
-  "lat": 44.4677293,
-  "lon": 26.0858283,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 752207731,
-  "lat": 45.8856528,
-  "lon": 22.900219,
+  "lat": 45.8856858,
+  "lon": 22.90025,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -606,7 +589,9 @@
   "lat": 44.4709181,
   "lon": 26.084069,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2024-10-09",
+   "man_made": "water_tap"
   }
  },
  {
@@ -621,10 +606,11 @@
  {
   "type": "node",
   "id": 814648697,
-  "lat": 44.4720191,
-  "lon": 26.0856248,
+  "lat": 44.4720209,
+  "lon": 26.0856395,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -809,10 +795,12 @@
  {
   "type": "node",
   "id": 877310041,
-  "lat": 45.2355967,
-  "lon": 26.5468451,
+  "lat": 45.2355395,
+  "lon": 26.5468752,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2026-10-26",
+   "man_made": "water_tap",
    "name": "Fântâna"
   }
  },
@@ -842,9 +830,14 @@
   "lat": 45.7225029,
   "lon": 25.7750155,
   "tags": {
+   "access": "permissive",
    "amenity": "drinking_water",
-   "name": "Izvor",
-   "name:ro": "Izvor"
+   "fee": "no",
+   "name": "Robinet apa curenta",
+   "name:en": "Water tap",
+   "name:ro": "Robinet apa curenta",
+   "operator": "Biserica Ortododoxa Prejmer",
+   "wheelchair": "yes"
   }
  },
  {
@@ -868,25 +861,15 @@
  },
  {
   "type": "node",
-  "id": 994494265,
-  "lat": 45.2088719,
-  "lon": 28.2618885,
-  "tags": {
-   "alt_name": "Izvorul Isuflet",
-   "amenity": "drinking_water",
-   "drinking_water": "yes",
-   "drinking_water:legal": "yes",
-   "name": "Izvorul Italienilor",
-   "natural": "spring"
-  }
- },
- {
-  "type": "node",
   "id": 1039258685,
   "lat": 44.9425121,
   "lon": 26.020263,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
   }
  },
  {
@@ -960,21 +943,13 @@
  },
  {
   "type": "node",
-  "id": 1188832915,
-  "lat": 45.731801,
-  "lon": 25.0292622,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Izvor"
-  }
- },
- {
-  "type": "node",
   "id": 1212979660,
   "lat": 45.3528107,
   "lon": 25.5505218,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-07-11",
+   "man_made": "water_tap"
   }
  },
  {
@@ -1079,8 +1054,8 @@
  {
   "type": "node",
   "id": 1264085778,
-  "lat": 45.737497,
-  "lon": 21.2166047,
+  "lat": 45.7375101,
+  "lon": 21.2164458,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -1091,9 +1066,16 @@
   "lat": 46.3046199,
   "lon": 25.2892268,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
+   "check_date": "2024-07-18",
+   "covered": "no",
+   "description": "Sajnos NEM ad viet. Szét van szedve. :-(",
+   "fee": "no",
+   "indoor": "no",
    "name": "Elek apó kútja",
-   "name:hu": "Elek apó kútja"
+   "name:hu": "Elek apó kútja",
+   "wheelchair": "yes"
   }
  },
  {
@@ -1129,7 +1111,9 @@
   "lat": 45.6454922,
   "lon": 25.5887033,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-07-20",
+   "fountain": "bubbler"
   }
  },
  {
@@ -1153,8 +1137,8 @@
  {
   "type": "node",
   "id": 1452650694,
-  "lat": 45.7455207,
-  "lon": 22.8727681,
+  "lat": 45.7455036,
+  "lon": 22.8727716,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -1200,25 +1184,20 @@
    "access": "yes",
    "amenity": "drinking_water",
    "fee": "no",
+   "fountain": "drinking",
    "indoor": "no"
   }
  },
  {
   "type": "node",
-  "id": 1455075793,
-  "lat": 45.7223895,
-  "lon": 22.8826532,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 1459531631,
-  "lat": 45.7173018,
-  "lon": 22.7779967,
+  "lat": 45.7174035,
+  "lon": 22.7771,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no"
   }
  },
  {
@@ -1256,7 +1235,9 @@
   "lat": 44.4208203,
   "lon": 26.1672676,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2025-07-07",
+   "fountain": "bubbler"
   }
  },
  {
@@ -1388,7 +1369,9 @@
   "lat": 45.7795536,
   "lon": 21.2372644,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-11-12",
+   "man_made": "water_tap"
   }
  },
  {
@@ -1450,17 +1433,6 @@
   "tags": {
    "amenity": "drinking_water",
    "name": "Fântână"
-  }
- },
- {
-  "type": "node",
-  "id": 1749002748,
-  "lat": 44.452164,
-  "lon": 26.044798,
-  "tags": {
-   "amenity": "drinking_water",
-   "check_date": "2023-11-06",
-   "name": "Cișmea"
   }
  },
  {
@@ -1553,17 +1525,9 @@
   "lat": 44.4407082,
   "lon": 26.0528822,
   "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 1759760082,
-  "lat": 44.4370644,
-  "lon": 26.0892145,
-  "tags": {
    "amenity": "drinking_water",
-   "fountain": "bubbler"
+   "check_date": "2025-12-17",
+   "man_made": "water_tap"
   }
  },
  {
@@ -1591,7 +1555,9 @@
   "lat": 44.4022955,
   "lon": 26.1071621,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2025-04-24",
+   "fountain": "bubbler"
   }
  },
  {
@@ -1619,7 +1585,9 @@
   "lat": 45.1147265,
   "lon": 24.3637955,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-01-06",
+   "fountain": "bubbler"
   }
  },
  {
@@ -1654,8 +1622,8 @@
  {
   "type": "node",
   "id": 1821669936,
-  "lat": 44.8992526,
-  "lon": 24.9309022,
+  "lat": 44.8991481,
+  "lon": 24.9298856,
   "tags": {
    "amenity": "drinking_water",
    "designation": "izvor"
@@ -1801,19 +1769,6 @@
  },
  {
   "type": "node",
-  "id": 1876786332,
-  "lat": 46.2900566,
-  "lon": 25.7332483,
-  "tags": {
-   "amenity": "drinking_water",
-   "indoor": "no",
-   "name": "Somlyó kút",
-   "natural": "spring",
-   "taste": "metallic"
-  }
- },
- {
-  "type": "node",
   "id": 1879736132,
   "lat": 46.1889599,
   "lon": 23.8401094,
@@ -1845,6 +1800,7 @@
   "lon": 23.7989097,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2025-07-15",
    "name": "Izvor",
    "natural": "spring"
   }
@@ -1969,17 +1925,20 @@
  {
   "type": "node",
   "id": 1935895967,
-  "lat": 45.2363263,
-  "lon": 26.5472297,
+  "lat": 45.2362684,
+  "lon": 26.5472533,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-10-27",
+   "man_made": "water_tap",
+   "operator": "Fântână"
   }
  },
  {
   "type": "node",
   "id": 1941121120,
-  "lat": 45.2819055,
-  "lon": 25.6192816,
+  "lat": 45.2819085,
+  "lon": 25.6192688,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -1990,7 +1949,8 @@
   "lat": 47.4613382,
   "lon": 26.3013847,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-08-09"
   }
  },
  {
@@ -2105,10 +2065,11 @@
  {
   "type": "node",
   "id": 2122496581,
-  "lat": 45.7315322,
-  "lon": 21.2413205,
+  "lat": 45.7315091,
+  "lon": 21.241348,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -2146,7 +2107,8 @@
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
-   "fee": "no"
+   "fee": "no",
+   "man_made": "water_tap"
   }
  },
  {
@@ -2155,8 +2117,12 @@
   "lat": 45.7863742,
   "lon": 23.9013817,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
-   "source": "La Moara Valii"
+   "covered": "yes",
+   "operator": "Izvorul Moara Vălii",
+   "source": "La Moara Valii",
+   "wheelchair": "no"
   }
  },
  {
@@ -2194,7 +2160,8 @@
   "lon": 27.4305313,
   "tags": {
    "amenity": "drinking_water",
-   "name": "fîntînă"
+   "name": "Fântână",
+   "name:ro": "Fântână"
   }
  },
  {
@@ -2213,14 +2180,16 @@
   "lat": 45.2922585,
   "lon": 21.883991,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2025-10-25",
+   "man_made": "water_tap"
   }
  },
  {
   "type": "node",
   "id": 2247695514,
-  "lat": 45.7525992,
-  "lon": 21.2527433,
+  "lat": 45.7525889,
+  "lon": 21.252636,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -2281,17 +2250,8 @@
   "lon": 26.097597,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2024-11-10",
    "fountain": "bubbler"
-  }
- },
- {
-  "type": "node",
-  "id": 2293288059,
-  "lat": 47.0940491,
-  "lon": 27.6650299,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "fîntînă"
   }
  },
  {
@@ -2351,29 +2311,12 @@
  },
  {
   "type": "node",
-  "id": 2295233241,
-  "lat": 46.3387954,
-  "lon": 23.4721665,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 2298648100,
-  "lat": 45.6425904,
-  "lon": 25.589332,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 2302353270,
   "lat": 47.9283053,
   "lon": 23.8867717,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -2382,7 +2325,8 @@
   "lat": 47.9285359,
   "lon": 23.8867959,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -2390,16 +2334,6 @@
   "id": 2315300371,
   "lat": 44.4448656,
   "lon": 26.0940094,
-  "tags": {
-   "amenity": "drinking_water",
-   "fountain": "bubbler"
-  }
- },
- {
-  "type": "node",
-  "id": 2315300437,
-  "lat": 44.4368514,
-  "lon": 26.0900193,
   "tags": {
    "amenity": "drinking_water",
    "fountain": "bubbler"
@@ -2435,21 +2369,9 @@
  },
  {
   "type": "node",
-  "id": 2351682682,
-  "lat": 44.412643,
-  "lon": 26.104937,
-  "tags": {
-   "amenity": "drinking_water",
-   "source": "wetap.org",
-   "wetap:status": "working",
-   "wetap:statusnote": "old fountain"
-  }
- },
- {
-  "type": "node",
   "id": 2355949729,
-  "lat": 44.61227,
-  "lon": 27.5610587,
+  "lat": 44.6122193,
+  "lon": 27.5610672,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -2550,22 +2472,11 @@
  },
  {
   "type": "node",
-  "id": 2377920235,
-  "lat": 45.287761,
-  "lon": 28.2822855,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Izvor"
-  }
- },
- {
-  "type": "node",
   "id": 2382308422,
   "lat": 45.4798641,
   "lon": 26.6792383,
   "tags": {
-   "amenity": "drinking_water",
-   "name": "fîntînă"
+   "amenity": "drinking_water"
   }
  },
  {
@@ -2586,8 +2497,14 @@
   "lat": 46.7710106,
   "lon": 23.5815514,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
-   "check_date": "2023-06-08",
+   "bottle": "yes",
+   "check_date": "2024-08-21",
+   "covered": "no",
+   "fee": "yes",
+   "indoor": "no",
+   "lit": "yes",
    "man_made": "water_tap",
    "wheelchair": "yes"
   }
@@ -2626,6 +2543,8 @@
   "lon": 23.009775,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2024-07-30",
+   "fountain": "drinking",
    "name": "Spring"
   }
  },
@@ -2651,10 +2570,13 @@
  {
   "type": "node",
   "id": 2394684000,
-  "lat": 44.6789927,
-  "lon": 21.7117533,
+  "lat": 44.6786888,
+  "lon": 21.711882,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
   }
  },
  {
@@ -2666,6 +2588,24 @@
    "amenity": "drinking_water",
    "check_date": "2021-09-02",
    "fountain": "bubbler",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 2397663234,
+  "lat": 46.7685075,
+  "lon": 23.5756328,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "check_date": "2024-08-21",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "drinking",
+   "indoor": "no",
+   "lit": "yes",
    "wheelchair": "yes"
   }
  },
@@ -2688,6 +2628,7 @@
   "lon": 23.5899575,
   "tags": {
    "amenity": "drinking_water",
+   "man_made": "water_tap",
    "wheelchair": "yes"
   }
  },
@@ -2726,16 +2667,6 @@
  },
  {
   "type": "node",
-  "id": 2401841082,
-  "lat": 45.9278985,
-  "lon": 24.9373978,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Cișmea"
-  }
- },
- {
-  "type": "node",
   "id": 2401892174,
   "lat": 45.9258943,
   "lon": 24.933889,
@@ -2766,16 +2697,6 @@
  },
  {
   "type": "node",
-  "id": 2401900376,
-  "lat": 45.9500573,
-  "lon": 24.9176348,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Fântână"
-  }
- },
- {
-  "type": "node",
   "id": 2424112638,
   "lat": 45.4470455,
   "lon": 23.7716249,
@@ -2790,15 +2711,6 @@
   "id": 2430127035,
   "lat": 47.0907205,
   "lon": 27.309485,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 2432136652,
-  "lat": 45.5756407,
-  "lon": 22.4299779,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -2882,6 +2794,7 @@
   "tags": {
    "amenity": "drinking_water",
    "check_date": "2023-04-11",
+   "description": "Izvorul Laurențiu și Ilie Duican",
    "name": "Izvorul L.I.D.",
    "natural": "spring"
   }
@@ -2968,7 +2881,8 @@
   "lat": 46.067839,
   "lon": 23.5657205,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2025-08-13"
   }
  },
  {
@@ -3210,16 +3124,6 @@
  },
  {
   "type": "node",
-  "id": 2703034715,
-  "lat": 44.7200029,
-  "lon": 22.54384,
-  "tags": {
-   "amenity": "drinking_water",
-   "source": "Alexandru Pufan"
-  }
- },
- {
-  "type": "node",
   "id": 2703243562,
   "lat": 44.6753794,
   "lon": 22.5996729,
@@ -3330,8 +3234,8 @@
  {
   "type": "node",
   "id": 2715107520,
-  "lat": 44.7731707,
-  "lon": 22.4999411,
+  "lat": 44.7731829,
+  "lon": 22.4999244,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -3359,15 +3263,6 @@
   "id": 2720663753,
   "lat": 44.7144362,
   "lon": 22.5935103,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 2720663756,
-  "lat": 44.761214,
-  "lon": 22.5380806,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -3645,7 +3540,9 @@
   "lat": 44.4365744,
   "lon": 26.1067615,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2024-05-21",
+   "fountain": "bubbler"
   }
  },
  {
@@ -3726,6 +3623,8 @@
   "lon": 23.6263408,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2025-09-23",
+   "fountain": "bubbler",
    "indoor": "no"
   }
  },
@@ -3736,6 +3635,8 @@
   "lon": 23.5870689,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2024-07-07",
+   "fountain": "bubbler",
    "indoor": "no"
   }
  },
@@ -3746,6 +3647,7 @@
   "lon": 23.5857364,
   "tags": {
    "amenity": "drinking_water",
+   "fountain": "bubbler",
    "indoor": "no"
   }
  },
@@ -3892,8 +3794,8 @@
  {
   "type": "node",
   "id": 2999939557,
-  "lat": 44.6288935,
-  "lon": 22.6046922,
+  "lat": 44.6291643,
+  "lon": 22.6043492,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -3913,7 +3815,9 @@
   "lat": 44.1318197,
   "lon": 22.9938964,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2024-07-30",
+   "man_made": "water_tap"
   }
  },
  {
@@ -3937,10 +3841,14 @@
  {
   "type": "node",
   "id": 3028118190,
-  "lat": 44.9310615,
-  "lon": 26.0133788,
+  "lat": 44.9310582,
+  "lon": 26.013366,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-08-19"
   }
  },
  {
@@ -4037,8 +3945,8 @@
  {
   "type": "node",
   "id": 3086166528,
-  "lat": 44.8504776,
-  "lon": 24.8549017,
+  "lat": 44.8504208,
+  "lon": 24.8548726,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -4046,19 +3954,22 @@
  {
   "type": "node",
   "id": 3086166532,
-  "lat": 44.850192,
-  "lon": 24.8549546,
+  "lat": 44.8501777,
+  "lon": 24.8549817,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "seasonal": "yes"
   }
  },
  {
   "type": "node",
   "id": 3086167540,
-  "lat": 44.8531626,
-  "lon": 24.8477176,
+  "lat": 44.8532014,
+  "lon": 24.8476848,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "operator": "Izvorul Sfântul Mina"
   }
  },
  {
@@ -4115,7 +4026,12 @@
   "lat": 44.6431907,
   "lon": 26.2215605,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "check_date": "2025-08-26",
+   "fee": "no",
+   "man_made": "water_tap",
+   "wheelchair": "yes"
   }
  },
  {
@@ -4193,6 +4109,7 @@
   "lon": 24.3200811,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2025-08-02",
    "name": "Izvoarele 1 și 2 Căciulata",
    "source": "survey by Florentin Pandele"
   }
@@ -4200,10 +4117,12 @@
  {
   "type": "node",
   "id": 3196063387,
-  "lat": 45.806265,
+  "lat": 45.8062544,
   "lon": 23.7366417,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "name": "Șipot Valea lui Pate",
+   "natural": "spring"
   }
  },
  {
@@ -4230,7 +4149,13 @@
   "lat": 45.7979575,
   "lon": 23.7157102,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "Șipot Arină",
+   "natural": "spring",
+   "seasonal": "no",
+   "wheelchair": "no"
   }
  },
  {
@@ -4294,18 +4219,6 @@
  },
  {
   "type": "node",
-  "id": 3369613093,
-  "lat": 45.1988296,
-  "lon": 28.2619495,
-  "tags": {
-   "amenity": "drinking_water",
-   "fee": "no",
-   "natural": "spring",
-   "wheelchair": "no"
-  }
- },
- {
-  "type": "node",
   "id": 3423869974,
   "lat": 45.8005834,
   "lon": 23.8375129,
@@ -4350,7 +4263,8 @@
   "lat": 45.764768,
   "lon": 21.2230472,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -4359,7 +4273,9 @@
   "lat": 45.7571161,
   "lon": 21.2143752,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2025-05-10",
+   "man_made": "water_tap"
   }
  },
  {
@@ -4368,6 +4284,7 @@
   "lat": 45.7564465,
   "lon": 21.2244234,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
    "man_made": "water_tap"
   }
@@ -4379,8 +4296,17 @@
   "lon": 21.2268822,
   "tags": {
    "amenity": "drinking_water",
+   "bottle": "yes",
    "check_date": "2023-05-22",
-   "fountain": "drinking"
+   "cold_water": "no",
+   "fee": "no",
+   "fountain": "bottle_refill;bubbler;water_tap",
+   "hot_water": "no",
+   "iced_water": "no",
+   "opening_hours": "24/7",
+   "room_temperature_water": "yes",
+   "seasonal": "no",
+   "warm_water": "no"
   }
  },
  {
@@ -4389,7 +4315,9 @@
   "lat": 45.7579145,
   "lon": 21.2295222,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
+   "fee": "no",
    "fountain": "bubbler"
   }
  },
@@ -4414,8 +4342,8 @@
  {
   "type": "node",
   "id": 3512278998,
-  "lat": 45.7513257,
-  "lon": 21.221608,
+  "lat": 45.7512873,
+  "lon": 21.2216301,
   "tags": {
    "amenity": "drinking_water",
    "check_date": "2022-05-29",
@@ -4425,8 +4353,8 @@
  {
   "type": "node",
   "id": 3544038595,
-  "lat": 45.7578353,
-  "lon": 21.2504708,
+  "lat": 45.7578231,
+  "lon": 21.2504299,
   "tags": {
    "amenity": "drinking_water",
    "check_date": "2023-08-19",
@@ -4440,8 +4368,10 @@
   "lon": 24.0915565,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2024-08-10",
    "description": "Holy water",
-   "indoor": "yes"
+   "indoor": "yes",
+   "man_made": "water_tap"
   }
  },
  {
@@ -4458,15 +4388,6 @@
   "id": 3565754736,
   "lat": 45.6398251,
   "lon": 25.58505,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 3567700830,
-  "lat": 44.6539663,
-  "lon": 22.8904022,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -4549,8 +4470,8 @@
  {
   "type": "node",
   "id": 3628507514,
-  "lat": 45.7492086,
-  "lon": 21.2086768,
+  "lat": 45.7492114,
+  "lon": 21.2088369,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -4561,7 +4482,14 @@
   "lat": 46.2194206,
   "lon": 24.7932314,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
+   "bottle": "yes",
+   "check_date": "2024-08-12",
+   "covered": "no",
+   "fee": "no",
+   "indoor": "no",
+   "man_made": "water_tap",
    "name": "Izvorul de Ceas",
    "name:ro": "Izvorul de Ceas"
   }
@@ -4667,8 +4595,9 @@
   "lat": 46.8339206,
   "lon": 25.5570109,
   "tags": {
-   "alt_name:hu": "Ballangi víz;Ballang-forrás",
+   "access": "yes",
    "amenity": "drinking_water",
+   "name": "Izvorul Sfânta Ana",
    "name:hu": "Szent Anna-forrás",
    "natural": "spring"
   }
@@ -4685,21 +4614,13 @@
  },
  {
   "type": "node",
-  "id": 3756161280,
-  "lat": 46.8443545,
-  "lon": 25.5652638,
-  "tags": {
-   "amenity": "drinking_water",
-   "natural": "spring"
-  }
- },
- {
-  "type": "node",
   "id": 3758550801,
   "lat": 45.6639413,
   "lon": 25.6140943,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2024-09-28",
+   "man_made": "water_tap"
   }
  },
  {
@@ -4760,8 +4681,8 @@
  {
   "type": "node",
   "id": 4131359699,
-  "lat": 46.444873,
-  "lon": 25.3966248,
+  "lat": 46.4447067,
+  "lon": 25.3965142,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -4830,15 +4751,6 @@
   "tags": {
    "amenity": "drinking_water",
    "name": "Bună "
-  }
- },
- {
-  "type": "node",
-  "id": 4218844994,
-  "lat": 44.4021449,
-  "lon": 26.111851,
-  "tags": {
-   "amenity": "drinking_water"
   }
  },
  {
@@ -4938,7 +4850,7 @@
   "lon": 25.9902426,
   "tags": {
    "amenity": "drinking_water",
-   "name": "izvor"
+   "name": "Izvor Plopșoru"
   }
  },
  {
@@ -4967,6 +4879,8 @@
   "lon": 22.0642859,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2026-08-11",
+   "natural": "spring",
    "source": "Lazar C."
   }
  },
@@ -5043,16 +4957,6 @@
    "name": "Apa minerală Tiva",
    "name:hu": "Tiva borvíz",
    "water_characteristic": "mineral"
-  }
- },
- {
-  "type": "node",
-  "id": 4336587592,
-  "lat": 46.1804468,
-  "lon": 21.3294598,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Intrare compania apa"
   }
  },
  {
@@ -5135,10 +5039,11 @@
  {
   "type": "node",
   "id": 4365382390,
-  "lat": 44.4631952,
-  "lon": 26.1044584,
+  "lat": 44.4631528,
+  "lon": 26.1047293,
   "tags": {
    "amenity": "drinking_water",
+   "man_made": "water_tap",
    "name": "Cișmea",
    "name:ro": "Izvor apă potabilă"
   }
@@ -5200,8 +5105,8 @@
  {
   "type": "node",
   "id": 4449731897,
-  "lat": 45.7280772,
-  "lon": 24.0474752,
+  "lat": 45.7280701,
+  "lon": 24.0474809,
   "tags": {
    "amenity": "drinking_water",
    "name": "Apă",
@@ -5276,8 +5181,8 @@
  {
   "type": "node",
   "id": 4483632510,
-  "lat": 45.7333872,
-  "lon": 21.2319942,
+  "lat": 45.7333481,
+  "lon": 21.2319865,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -5285,8 +5190,8 @@
  {
   "type": "node",
   "id": 4483632511,
-  "lat": 45.7355253,
-  "lon": 21.2395651,
+  "lat": 45.7354921,
+  "lon": 21.2395068,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -5297,7 +5202,8 @@
   "lat": 45.7459604,
   "lon": 21.2266934,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -5309,8 +5215,15 @@
    "access": "yes",
    "amenity": "drinking_water",
    "bottle": "yes",
+   "cold_water": "no",
    "fee": "no",
-   "operator": "Aquatim SA"
+   "fountain": "water_tap",
+   "hot_water": "no",
+   "iced_water": "no",
+   "opening_hours": "24/7",
+   "operator": "Aquatim SA",
+   "room_temperature_water": "yes",
+   "warm_water": "no"
   }
  },
  {
@@ -5329,6 +5242,8 @@
   "lon": 25.6309259,
   "tags": {
    "amenity": "drinking_water",
+   "check_date": "2026-04-06",
+   "fountain": "bubbler",
    "name": "Apă"
   }
  },
@@ -5438,7 +5353,12 @@
   "lat": 45.7533731,
   "lon": 21.2380191,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "not:tourism:artwork": "yes",
+   "opening_hours": "24/7"
   }
  },
  {
@@ -5483,8 +5403,8 @@
  {
   "type": "node",
   "id": 4727239785,
-  "lat": 45.7454136,
-  "lon": 21.2289253,
+  "lat": 45.7453397,
+  "lon": 21.2289065,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -5540,13 +5460,12 @@
  },
  {
   "type": "node",
-  "id": 4777249423,
-  "lat": 45.7599843,
-  "lon": 21.277004,
+  "id": 4777249223,
+  "lat": 45.7599349,
+  "lon": 21.2770484,
   "tags": {
    "amenity": "drinking_water",
-   "name": "Fântână publică",
-   "name:en": "Public fountain"
+   "man_made": "water_tap"
   }
  },
  {
@@ -5567,6 +5486,7 @@
   "lon": 24.6521402,
   "tags": {
    "amenity": "drinking_water",
+   "fountain": "drinking",
    "name:en": "Izvor"
   }
  },
@@ -5583,8 +5503,8 @@
  {
   "type": "node",
   "id": 4782453223,
-  "lat": 45.1300143,
-  "lon": 24.6391093,
+  "lat": 45.1300216,
+  "lon": 24.639137,
   "tags": {
    "amenity": "drinking_water",
    "name:en": "Izvor"
@@ -5593,8 +5513,8 @@
  {
   "type": "node",
   "id": 4785778122,
-  "lat": 45.3449664,
-  "lon": 24.2453115,
+  "lat": 45.345029,
+  "lon": 24.2451004,
   "tags": {
    "amenity": "drinking_water",
    "name:en": "public water"
@@ -5648,27 +5568,9 @@
  },
  {
   "type": "node",
-  "id": 4791608802,
-  "lat": 46.3801512,
-  "lon": 25.3610497,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 4791609318,
   "lat": 46.4016883,
   "lon": 25.3710883,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 4791786621,
-  "lat": 46.9540974,
-  "lon": 25.9881363,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -5695,11 +5597,12 @@
  {
   "type": "node",
   "id": 4798243722,
-  "lat": 47.6932053,
-  "lon": 23.7759885,
+  "lat": 47.6935014,
+  "lon": 23.775664,
   "tags": {
    "amenity": "drinking_water",
-   "name:en": "izvor"
+   "name": "Izvor Gutâi",
+   "name:en": "Gutâi Spring"
   }
  },
  {
@@ -5751,7 +5654,10 @@
   "lat": 47.0656574,
   "lon": 21.9346742,
   "tags": {
-   "amenity": "drinking_water"
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
   }
  },
  {
@@ -5760,7 +5666,10 @@
   "lat": 47.0663747,
   "lon": 21.9334935,
   "tags": {
-   "amenity": "drinking_water"
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
   }
  },
  {
@@ -5769,7 +5678,10 @@
   "lat": 47.0439112,
   "lon": 21.9341819,
   "tags": {
-   "amenity": "drinking_water"
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
   }
  },
  {
@@ -5778,7 +5690,9 @@
   "lat": 47.043961,
   "lon": 21.9347632,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
   }
  },
  {
@@ -5787,7 +5701,9 @@
   "lat": 47.0435471,
   "lon": 21.9339458,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
   }
  },
  {
@@ -5817,16 +5733,6 @@
   "tags": {
    "amenity": "drinking_water",
    "name": "Izvor"
-  }
- },
- {
-  "type": "node",
-  "id": 4884239321,
-  "lat": 45.1559625,
-  "lon": 24.6750945,
-  "tags": {
-   "amenity": "drinking_water",
-   "name:es": "Fuente de agua potable"
   }
  },
  {
@@ -5914,15 +5820,6 @@
  },
  {
   "type": "node",
-  "id": 4937015922,
-  "lat": 46.9451205,
-  "lon": 26.1292733,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 4938449921,
   "lat": 47.410192,
   "lon": 25.5800992,
@@ -5942,8 +5839,8 @@
  {
   "type": "node",
   "id": 4940685323,
-  "lat": 47.5607245,
-  "lon": 25.0505187,
+  "lat": 47.5607649,
+  "lon": 25.0503427,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -6008,23 +5905,17 @@
  },
  {
   "type": "node",
-  "id": 5028891568,
-  "lat": 45.5747033,
-  "lon": 22.4511898,
-  "tags": {
-   "amenity": "drinking_water",
-   "man_made": "water_well",
-   "pump": "manual"
-  }
- },
- {
-  "type": "node",
   "id": 5045461920,
-  "lat": 46.2196695,
-  "lon": 24.7949004,
+  "lat": 46.2196129,
+  "lon": 24.7949402,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
-   "disused": "yes"
+   "bottle": "yes",
+   "check_date": "2026-09-03",
+   "covered": "no",
+   "fee": "no",
+   "indoor": "no"
   }
  },
  {
@@ -6076,8 +5967,8 @@
  {
   "type": "node",
   "id": 5073701119,
-  "lat": 46.7691058,
-  "lon": 23.6321634,
+  "lat": 46.7690865,
+  "lon": 23.6321527,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -6094,8 +5985,8 @@
  {
   "type": "node",
   "id": 5073701421,
-  "lat": 46.7687864,
-  "lon": 23.6328021,
+  "lat": 46.7687791,
+  "lon": 23.6327283,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -6156,14 +6047,16 @@
   "lon": 21.2261885,
   "tags": {
    "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
    "man_made": "water_tap"
   }
  },
  {
   "type": "node",
   "id": 5109631423,
-  "lat": 44.862805,
-  "lon": 24.8718812,
+  "lat": 44.8627755,
+  "lon": 24.8719147,
   "tags": {
    "amenity": "drinking_water",
    "fountain": "drinking"
@@ -6172,8 +6065,8 @@
  {
   "type": "node",
   "id": 5109719118,
-  "lat": 44.8494736,
-  "lon": 24.8456426,
+  "lat": 44.8494532,
+  "lon": 24.845657,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -6414,8 +6307,8 @@
  {
   "type": "node",
   "id": 5169054495,
-  "lat": 45.732003,
-  "lon": 21.2605132,
+  "lat": 45.7319712,
+  "lon": 21.2605323,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
@@ -6424,18 +6317,6 @@
    "fee": "no",
    "name": "AquaStrop",
    "operator": "AquaStrop",
-   "website": "http://www.aquastrop.ro/"
-  }
- },
- {
-  "type": "node",
-  "id": 5169065092,
-  "lat": 45.7628096,
-  "lon": 21.2478754,
-  "tags": {
-   "amenity": "drinking_water",
-   "description": "Payed filtered water.",
-   "name": "AquaStrop",
    "website": "http://www.aquastrop.ro/"
   }
  },
@@ -6502,10 +6383,14 @@
  {
   "type": "node",
   "id": 5240222960,
-  "lat": 45.494216,
-  "lon": 21.7297855,
+  "lat": 45.4943251,
+  "lon": 21.7295468,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "permissive",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "no"
   }
  },
  {
@@ -6567,8 +6452,8 @@
  {
   "type": "node",
   "id": 5291662937,
-  "lat": 46.481238,
-  "lon": 23.5113894,
+  "lat": 46.4805085,
+  "lon": 23.5123228,
   "tags": {
    "amenity": "drinking_water",
    "name": "Izvorul Dacilor"
@@ -6658,8 +6543,8 @@
  {
   "type": "node",
   "id": 5467717926,
-  "lat": 45.0864803,
-  "lon": 21.8870716,
+  "lat": 45.0865027,
+  "lon": 21.8870603,
   "tags": {
    "amenity": "drinking_water",
    "natural": "spring"
@@ -6756,7 +6641,8 @@
    "access": "yes",
    "amenity": "drinking_water",
    "bottle": "yes",
-   "fee": "no"
+   "fee": "no",
+   "fountain": "drinking"
   }
  },
  {
@@ -6872,15 +6758,6 @@
  },
  {
   "type": "node",
-  "id": 5719192722,
-  "lat": 44.971242,
-  "lon": 24.2820068,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 5720078922,
   "lat": 45.9849117,
   "lon": 23.4869404,
@@ -6900,8 +6777,8 @@
  {
   "type": "node",
   "id": 5720087122,
-  "lat": 45.9177495,
-  "lon": 23.6649484,
+  "lat": 45.9177426,
+  "lon": 23.6649424,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -6932,7 +6809,7 @@
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
-   "operator": "Izvor"
+   "name": "Izvor"
   }
  },
  {
@@ -7085,16 +6962,20 @@
   "lat": 45.7469502,
   "lon": 21.2295656,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
   "type": "node",
   "id": 5832098285,
-  "lat": 45.7472829,
-  "lon": 21.2343536,
+  "lat": 45.7473203,
+  "lon": 21.2342785,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
+   "fee": "no",
+   "man_made": "water_tap",
    "name": "Izvor biserică",
    "name:en": "Church spring"
   }
@@ -7131,8 +7012,8 @@
  {
   "type": "node",
   "id": 5850896893,
-  "lat": 45.7939607,
-  "lon": 24.1467145,
+  "lat": 45.7939132,
+  "lon": 24.1466804,
   "tags": {
    "amenity": "drinking_water",
    "check_date": "2022-04-24",
@@ -7160,8 +7041,8 @@
  {
   "type": "node",
   "id": 5871224890,
-  "lat": 45.1017536,
-  "lon": 24.3545714,
+  "lat": 45.1017775,
+  "lon": 24.3545776,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -7208,7 +7089,8 @@
   "lat": 44.4379659,
   "lon": 26.0632985,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -7218,7 +7100,8 @@
   "lon": 24.1566101,
   "tags": {
    "amenity": "drinking_water",
-   "check_date": "2021-09-20"
+   "check_date": "2021-09-20",
+   "fountain": "bubbler"
   }
  },
  {
@@ -7238,7 +7121,8 @@
   "lat": 45.7827979,
   "lon": 24.1400248,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -7313,7 +7197,8 @@
   "tags": {
    "addr:city": "Sibiu",
    "addr:street": "Bulevardul Mihai Viteazul",
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2025-12-25"
   }
  },
  {
@@ -7365,6 +7250,7 @@
   "tags": {
    "amenity": "drinking_water",
    "drinking_water": "yes",
+   "fee": "no",
    "name": "Izvorul Boldizsár - Izvorul nr.3",
    "name:hu": "Boldizsár forrás - 3-as forrás",
    "natural": "spring"
@@ -7378,6 +7264,7 @@
   "tags": {
    "amenity": "drinking_water",
    "drinking_water": "yes",
+   "fee": "no",
    "name": "Izvorul László - Izvorul nr.5",
    "name:hu": "László forrás - 5-ös forrás",
    "natural": "spring"
@@ -7391,6 +7278,7 @@
   "tags": {
    "amenity": "drinking_water",
    "drinking_water": "yes",
+   "fee": "no",
    "name": "Izvorul Lázár - Izvorul nr.6",
    "name:hu": "Lázar forrás - 6-os forrás",
    "natural": "spring"
@@ -7428,6 +7316,7 @@
   "lat": 46.9719244,
   "lon": 25.5598682,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
    "drinking_water": "yes",
    "name": "Izvor apă minerală",
@@ -7492,10 +7381,11 @@
  {
   "type": "node",
   "id": 6005263726,
-  "lat": 45.424371,
-  "lon": 28.0417359,
+  "lat": 45.4243387,
+  "lon": 28.0417139,
   "tags": {
    "amenity": "drinking_water",
+   "man_made": "water_tap",
    "wheelchair": "no"
   }
  },
@@ -7537,8 +7427,8 @@
  {
   "type": "node",
   "id": 6019902204,
-  "lat": 45.0794632,
-  "lon": 28.5028673,
+  "lat": 45.0795368,
+  "lon": 28.5028424,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
@@ -7549,20 +7439,11 @@
  {
   "type": "node",
   "id": 6043687617,
-  "lat": 47.1790984,
-  "lon": 27.5684397,
+  "lat": 47.1790716,
+  "lon": 27.568378,
   "tags": {
    "amenity": "drinking_water",
    "man_made": "water_tap"
-  }
- },
- {
-  "type": "node",
-  "id": 6043687618,
-  "lat": 47.1790511,
-  "lon": 27.5674804,
-  "tags": {
-   "amenity": "drinking_water"
   }
  },
  {
@@ -7584,17 +7465,23 @@
   "lon": 26.1069812,
   "tags": {
    "amenity": "drinking_water",
-   "image": "https://d1cuyjsrcm0gby.cloudfront.net/g52HO8LJ2lDkhFTyjsWnMQ/thumb-2048.jpg",
+   "image": "https://photos.app.goo.gl/vh6KhkBpCsDRyTgr6",
+   "man_made": "water_tap",
    "mapillary": "365710148157779"
   }
  },
  {
   "type": "node",
   "id": 6049432618,
-  "lat": 44.4063001,
-  "lon": 26.1185048,
+  "lat": 44.4062779,
+  "lon": 26.1184902,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "check_date": "2026-03-14",
+   "fee": "no",
+   "man_made": "water_tap",
+   "seasonal": "yes"
   }
  },
  {
@@ -7609,21 +7496,14 @@
  },
  {
   "type": "node",
-  "id": 6068484015,
-  "lat": 44.4377612,
-  "lon": 26.0909237,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 6071372146,
   "lat": 44.4237813,
   "lon": 26.1030655,
   "tags": {
    "amenity": "drinking_water",
-   "image": "https://d1cuyjsrcm0gby.cloudfront.net/7EAzJcVRGE8H-7IVUNNR-Q/thumb-2048.jpg",
+   "bottle": "yes",
+   "dog": "no",
+   "image": "https://photos.app.goo.gl/KGioG8mena1vsRcdA",
    "mapillary": "292990008992981"
   }
  },
@@ -7692,37 +7572,11 @@
  {
   "type": "node",
   "id": 6252132852,
-  "lat": 45.7285245,
-  "lon": 21.209726,
+  "lat": 45.7285367,
+  "lon": 21.2096657,
   "tags": {
    "amenity": "drinking_water",
    "man_made": "water_tap"
-  }
- },
- {
-  "type": "node",
-  "id": 6257526106,
-  "lat": 45.7305106,
-  "lon": 21.2091108,
-  "tags": {
-   "amenity": "drinking_water",
-   "description": "Payed filtered water.",
-   "fee": "yes",
-   "name": "AquaStrop",
-   "website": "http://www.aquastrop.ro/"
-  }
- },
- {
-  "type": "node",
-  "id": 6257526107,
-  "lat": 45.7248605,
-  "lon": 21.2025976,
-  "tags": {
-   "amenity": "drinking_water",
-   "description": "Payed filtered water.",
-   "fee": "yes",
-   "name": "AquaStrop",
-   "website": "http://www.aquastrop.ro/"
   }
  },
  {
@@ -7735,6 +7589,20 @@
    "amenity": "drinking_water",
    "name": "Fântână",
    "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 6276553356,
+  "lat": 46.0914923,
+  "lon": 25.6494998,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "intermittent": "no",
+   "name": "izvor apă minerală",
+   "name:hu": "F9 fúrás borvízkút / Baross-forrás",
+   "natural": "spring"
   }
  },
  {
@@ -7776,7 +7644,9 @@
   "lat": 46.766256,
   "lon": 23.5611166,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "check_date": "2026-04-01",
+   "fountain": "bubbler"
   }
  },
  {
@@ -7791,8 +7661,8 @@
  {
   "type": "node",
   "id": 6336672061,
-  "lat": 45.2467424,
-  "lon": 24.3383047,
+  "lat": 45.2467511,
+  "lon": 24.3382651,
   "tags": {
    "amenity": "drinking_water",
    "name": "Izvorul 8",
@@ -7806,6 +7676,20 @@
   "lon": 23.8016688,
   "tags": {
    "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 6366098526,
+  "lat": 45.4112782,
+  "lon": 22.2177742,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "material": "marble",
+   "name": "Gura Leului",
+   "wheelchair": "limited"
   }
  },
  {
@@ -7827,7 +7711,8 @@
   "lat": 44.299391,
   "lon": 23.8054891,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -7836,7 +7721,8 @@
   "lat": 44.3017117,
   "lon": 23.8051268,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -7965,8 +7851,8 @@
  {
   "type": "node",
   "id": 6621163190,
-  "lat": 47.1771677,
-  "lon": 23.0546057,
+  "lat": 47.1771801,
+  "lon": 23.054548,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
@@ -8000,20 +7886,12 @@
  },
  {
   "type": "node",
-  "id": 6639560485,
-  "lat": 44.4292144,
-  "lon": 26.1022177,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 6657891809,
   "lat": 45.3560003,
   "lon": 25.5422598,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -8038,15 +7916,6 @@
  },
  {
   "type": "node",
-  "id": 6683178285,
-  "lat": 45.2803407,
-  "lon": 21.8925535,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 6685466190,
   "lat": 46.0844411,
   "lon": 24.4059677,
@@ -8061,17 +7930,6 @@
   "lon": 24.323135,
   "tags": {
    "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 6696929085,
-  "lat": 44.4219394,
-  "lon": 26.0340961,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Cișmea",
-   "name:en": "Water spout"
   }
  },
  {
@@ -8127,7 +7985,7 @@
   "tags": {
    "amenity": "drinking_water",
    "name": "Apa alcalina",
-   "name:en": "Wather"
+   "name:en": "Water"
   }
  },
  {
@@ -8151,20 +8009,14 @@
  },
  {
   "type": "node",
-  "id": 6806218096,
-  "lat": 44.6786256,
-  "lon": 21.6799131,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 6807985586,
   "lat": 45.3203772,
   "lon": 22.9042763,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no"
   }
  },
  {
@@ -8209,7 +8061,8 @@
   "lat": 44.4801292,
   "lon": 26.0810025,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -8243,8 +8096,8 @@
  {
   "type": "node",
   "id": 6989287965,
-  "lat": 45.7376389,
-  "lon": 21.2411451,
+  "lat": 45.7376043,
+  "lon": 21.2411357,
   "tags": {
    "amenity": "drinking_water",
    "fee": "yes",
@@ -8294,21 +8147,24 @@
   "lat": 45.7465032,
   "lon": 21.2165015,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
+   "fee": "no",
    "man_made": "water_tap"
   }
  },
  {
   "type": "node",
   "id": 7155879577,
-  "lat": 47.2094381,
-  "lon": 22.699674,
+  "lat": 47.2094549,
+  "lon": 22.6996903,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
    "bottle": "yes",
    "covered": "yes",
    "fee": "no",
+   "indoor": "no",
    "wheelchair": "yes"
   }
  },
@@ -8346,26 +8202,33 @@
   "lat": 45.7467565,
   "lon": 21.2278113,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
   "type": "node",
   "id": 7280163267,
-  "lat": 45.7406215,
-  "lon": 21.2394555,
+  "lat": 45.7406608,
+  "lon": 21.2394072,
   "tags": {
    "amenity": "drinking_water",
-   "man_made": "water_tap"
+   "bottle": "yes",
+   "fee": "no",
+   "man_made": "water_tap",
+   "not:tourism:artwork": "yes",
+   "opening_hours": "24/7",
+   "seasonal": "spring;summer;autumn"
   }
  },
  {
   "type": "node",
   "id": 7284237357,
-  "lat": 45.7503376,
-  "lon": 21.2317658,
+  "lat": 45.750347,
+  "lon": 21.2315237,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -8532,7 +8395,8 @@
   "lat": 45.2260928,
   "lon": 28.4705109,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "natural": "spring"
   }
  },
  {
@@ -8551,6 +8415,16 @@
   "lon": 21.7293575,
   "tags": {
    "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 7783748685,
+  "lat": 46.9742611,
+  "lon": 25.5660627,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "izvor dezafectat"
   }
  },
  {
@@ -8587,8 +8461,7 @@
   "lat": 46.2755805,
   "lon": 21.1713915,
   "tags": {
-   "amenity": "drinking_water",
-   "name": "Point d'ea"
+   "amenity": "drinking_water"
   }
  },
  {
@@ -8756,6 +8629,7 @@
    "bottle": "no",
    "description": "Only available during warmer seasons. Not available during colder seasons.",
    "drinking_water": "yes",
+   "fountain": "bubbler",
    "indoor": "no",
    "operator": "Apa Nova"
   }
@@ -8771,6 +8645,7 @@
    "bottle": "no",
    "description": "Only available during warmer seasons. Not available during colder seasons.",
    "drinking_water": "yes",
+   "fountain": "bubbler",
    "indoor": "no",
    "operator": "Apa Nova"
   }
@@ -8786,6 +8661,7 @@
    "bottle": "no",
    "description": "Only available during warmer seasons. Not available during colder seasons.",
    "drinking_water": "yes",
+   "fountain": "bubbler",
    "indoor": "no",
    "operator": "Apa Nova"
   }
@@ -8817,6 +8693,7 @@
    "bottle": "no",
    "description": "Only available during warmer seasons. Not available during colder seasons.",
    "drinking_water": "yes",
+   "fountain": "bubbler",
    "indoor": "no",
    "name": "Public drinking water",
    "operator": "Apa Nova"
@@ -8833,9 +8710,8 @@
    "bottle": "no",
    "description": "Only available during warmer seasons. Not available during colder seasons.",
    "drinking_water": "yes",
+   "fountain": "bubbler",
    "indoor": "no",
-   "name": "Apă de băut publică",
-   "name:en": "Public drinking water",
    "operator": "Apa Nova"
   }
  },
@@ -8845,7 +8721,8 @@
   "lat": 45.1489288,
   "lon": 24.6758507,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -8915,7 +8792,8 @@
   "lon": 23.5864857,
   "tags": {
    "addr:street": "Piata Lucian Blaga",
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "drinking"
   }
  },
  {
@@ -8943,7 +8821,12 @@
   "lat": 46.4545048,
   "lon": 23.4675805,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "indoor": "no",
+   "seasonal": "no",
+   "wheelchair": "yes"
   }
  },
  {
@@ -9039,7 +8922,7 @@
   "lon": 21.1232512,
   "tags": {
    "amenity": "drinking_water",
-   "indoor": "No"
+   "indoor": "no"
   }
  },
  {
@@ -9051,7 +8934,7 @@
    "access": "yes",
    "amenity": "drinking_water",
    "drinking_water": "yes",
-   "indoor": "No"
+   "indoor": "no"
   }
  },
  {
@@ -9061,15 +8944,15 @@
   "lon": 21.1205401,
   "tags": {
    "amenity": "drinking_water",
-   "indoor": "No",
+   "indoor": "no",
    "pump": "manual"
   }
  },
  {
   "type": "node",
   "id": 8808457111,
-  "lat": 45.5089348,
-  "lon": 25.5646936,
+  "lat": 45.5089272,
+  "lon": 25.564672,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -9110,7 +8993,7 @@
   "lon": 21.1247479,
   "tags": {
    "amenity": "drinking_water",
-   "indoor": "No"
+   "indoor": "no"
   }
  },
  {
@@ -9187,7 +9070,10 @@
   "lat": 44.420519,
   "lon": 26.0333575,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "mapillary": "1787891108278207"
   }
  },
  {
@@ -9211,8 +9097,8 @@
  {
   "type": "node",
   "id": 8949468277,
-  "lat": 45.3485637,
-  "lon": 25.5483441,
+  "lat": 45.3485597,
+  "lon": 25.5483659,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -9261,16 +9147,7 @@
   "lon": 26.0738318,
   "tags": {
    "amenity": "drinking_water",
-   "name": "Cișmea de apă"
-  }
- },
- {
-  "type": "node",
-  "id": 9028277822,
-  "lat": 44.4184826,
-  "lon": 26.0586472,
-  "tags": {
-   "amenity": "drinking_water"
+   "name": "Cișmea"
   }
  },
  {
@@ -9280,7 +9157,7 @@
   "lon": 26.0775713,
   "tags": {
    "amenity": "drinking_water",
-   "name": "Cișmea apă",
+   "fountain": "bubbler",
    "operator": "Apa Nova"
   }
  },
@@ -9291,27 +9168,27 @@
   "lon": 26.0659617,
   "tags": {
    "amenity": "drinking_water",
-   "name": "Cijmea apa"
+   "fountain": "bubbler"
   }
  },
  {
   "type": "node",
   "id": 9028282718,
-  "lat": 44.4265864,
-  "lon": 26.1038685,
+  "lat": 44.4265567,
+  "lon": 26.1037329,
   "tags": {
    "amenity": "drinking_water",
-   "fountain": "bubbler",
-   "name": "Apa"
+   "fountain": "bubbler"
   }
  },
  {
   "type": "node",
   "id": 9028282719,
-  "lat": 44.4342468,
-  "lon": 26.0804748,
+  "lat": 44.4341804,
+  "lon": 26.0807597,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -9330,8 +9207,7 @@
   "lat": 44.428077,
   "lon": 26.0606517,
   "tags": {
-   "amenity": "drinking_water",
-   "name": "Apa"
+   "amenity": "drinking_water"
   }
  },
  {
@@ -9347,28 +9223,27 @@
  {
   "type": "node",
   "id": 9028283118,
-  "lat": 44.4268705,
-  "lon": 26.103847,
+  "lat": 44.4268696,
+  "lon": 26.103716,
   "tags": {
    "amenity": "drinking_water",
-   "fountain": "bubbler",
-   "name": "Apa"
+   "fountain": "bubbler"
   }
  },
  {
   "type": "node",
   "id": 9028283119,
-  "lat": 44.4291428,
-  "lon": 26.1022604,
+  "lat": 44.4291754,
+  "lon": 26.1022973,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
    "bottle": "no",
    "covered": "no",
    "fee": "no",
+   "fountain": "bubbler",
    "indoor": "no",
-   "lit": "yes",
-   "name": "Apa"
+   "lit": "yes"
   }
  },
  {
@@ -9378,6 +9253,7 @@
   "lon": 26.0745383,
   "tags": {
    "amenity": "drinking_water",
+   "fountain": "bubbler",
    "name": "Cismea apa"
   }
  },
@@ -9388,6 +9264,7 @@
   "lon": 26.0756726,
   "tags": {
    "amenity": "drinking_water",
+   "fountain": "bubbler",
    "name": "Cișmea apa",
    "name:en": "Water fountain"
   }
@@ -9395,33 +9272,21 @@
  {
   "type": "node",
   "id": 9031441217,
-  "lat": 44.4270575,
-  "lon": 26.1011619,
+  "lat": 44.4269914,
+  "lon": 26.1011939,
   "tags": {
    "amenity": "drinking_water",
-   "fountain": "bubbler",
-   "name": "Cișmea"
+   "fountain": "bubbler"
   }
  },
  {
   "type": "node",
   "id": 9031441317,
-  "lat": 44.4266895,
-  "lon": 26.1011421,
+  "lat": 44.4266911,
+  "lon": 26.1011447,
   "tags": {
    "amenity": "drinking_water",
-   "fountain": "bubbler",
-   "name": "Cișmea"
-  }
- },
- {
-  "type": "node",
-  "id": 9034560218,
-  "lat": 44.4523752,
-  "lon": 26.0509069,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Cijmea apa"
+   "fountain": "bubbler"
   }
  },
  {
@@ -9483,6 +9348,7 @@
   "lon": 26.0789347,
   "tags": {
    "amenity": "drinking_water",
+   "fountain": "bubbler",
    "name": "Cijmea apa"
   }
  },
@@ -9550,15 +9416,6 @@
    "bottle": "yes",
    "fee": "no",
    "wheelchair": "yes"
-  }
- },
- {
-  "type": "node",
-  "id": 9223893532,
-  "lat": 44.4382047,
-  "lon": 26.0885478,
-  "tags": {
-   "amenity": "drinking_water"
   }
  },
  {
@@ -9671,8 +9528,8 @@
  {
   "type": "node",
   "id": 9504644691,
-  "lat": 45.6971526,
-  "lon": 21.2352881,
+  "lat": 45.6971142,
+  "lon": 21.2352338,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
@@ -9682,12 +9539,22 @@
  {
   "type": "node",
   "id": 9504683429,
-  "lat": 45.7262105,
-  "lon": 21.2678254,
+  "lat": 45.7261698,
+  "lon": 21.2678402,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
-   "drinking_water": "yes"
+   "bottle": "yes",
+   "cold_water": "no",
+   "drinking_water": "yes",
+   "fee": "no",
+   "fountain": "water_tap",
+   "hot_water": "no",
+   "iced_water": "no",
+   "opening_hours": "24/7",
+   "room_temperature_water": "yes",
+   "seasonal": "no",
+   "warm_water": "no"
   }
  },
  {
@@ -9732,15 +9599,6 @@
  },
  {
   "type": "node",
-  "id": 9685252907,
-  "lat": 44.9407627,
-  "lon": 26.0235689,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 9689393044,
   "lat": 44.4802817,
   "lon": 26.0829915,
@@ -9759,20 +9617,13 @@
  },
  {
   "type": "node",
-  "id": 9709399036,
-  "lat": 44.4812172,
-  "lon": 26.0830222,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 9714438229,
   "lat": 44.4394615,
   "lon": 26.1585812,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes"
   }
  },
  {
@@ -9798,11 +9649,13 @@
  {
   "type": "node",
   "id": 9726045918,
-  "lat": 44.4251055,
-  "lon": 26.0598227,
+  "lat": 44.4251499,
+  "lon": 26.0597776,
   "tags": {
    "amenity": "drinking_water",
-   "name": "Apa"
+   "description": "Drumul Sǎrii – Oficiul Stǎrii Civile",
+   "fountain": "bubbler",
+   "name": "Apǎ"
   }
  },
  {
@@ -9821,17 +9674,11 @@
   "lat": 44.9394246,
   "lon": 26.0254703,
   "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 9740934362,
-  "lat": 44.4756403,
-  "lon": 26.0770554,
-  "tags": {
    "amenity": "drinking_water",
-   "name": "Fountain"
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
   }
  },
  {
@@ -9848,19 +9695,14 @@
  {
   "type": "node",
   "id": 9768131724,
-  "lat": 44.9459178,
-  "lon": 26.0138125,
+  "lat": 44.9459502,
+  "lon": 26.0138104,
   "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 9772475340,
-  "lat": 46.4857704,
-  "lon": 25.1272667,
-  "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "dog": "yes",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
   }
  },
  {
@@ -9898,6 +9740,7 @@
   "lon": 26.0972812,
   "tags": {
    "amenity": "drinking_water",
+   "fee": "no",
    "fountain": "bubbler"
   }
  },
@@ -9923,8 +9766,8 @@
  {
   "type": "node",
   "id": 9807121982,
-  "lat": 47.6710452,
-  "lon": 23.773031,
+  "lat": 47.6711364,
+  "lon": 23.7730994,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
@@ -9932,7 +9775,8 @@
    "drinking_water": "yes",
    "fee": "no",
    "intermittent": "no",
-   "man_made": "spring_box"
+   "man_made": "spring_box",
+   "name": "Izvorul Mogoșa"
   }
  },
  {
@@ -9959,7 +9803,8 @@
   "lat": 45.7724454,
   "lon": 21.219551,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -9970,15 +9815,6 @@
   "tags": {
    "amenity": "drinking_water",
    "man_made": "water_tap"
-  }
- },
- {
-  "type": "node",
-  "id": 9859762948,
-  "lat": 46.7681787,
-  "lon": 23.5920722,
-  "tags": {
-   "amenity": "drinking_water"
   }
  },
  {
@@ -10080,7 +9916,8 @@
   "lat": 44.4755921,
   "lon": 26.0770411,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -10108,7 +9945,11 @@
   "lat": 44.4385099,
   "lon": 26.0906606,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "man_made": "water_tap"
   }
  },
  {
@@ -10118,7 +9959,7 @@
   "lon": 21.9328518,
   "tags": {
    "amenity": "drinking_water",
-   "image": "https://i.imgur.com/Ky4hB9B.jpg"
+   "panoramax": "6b0a5a88-45cf-4e0c-90b4-4467bce4f928"
   }
  },
  {
@@ -10127,7 +9968,9 @@
   "lat": 47.0569187,
   "lon": 21.9337744,
   "tags": {
-   "amenity": "drinking_water"
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila"
   }
  },
  {
@@ -10136,20 +9979,12 @@
   "lat": 47.0560079,
   "lon": 21.9352342,
   "tags": {
+   "addr:city": "Oradea",
    "amenity": "drinking_water",
    "bottle": "yes",
-   "image": "https://i.imgur.com/VuvIGas.jpg"
-  }
- },
- {
-  "type": "node",
-  "id": 9945759885,
-  "lat": 47.0539466,
-  "lon": 21.9350924,
-  "tags": {
-   "amenity": "drinking_water",
-   "bottle": "yes",
-   "image": "https://i.imgur.com/5CL0j1U.jpg"
+   "name": "apa potabila",
+   "operator": "CAO",
+   "panoramax": "ea11577d-74ad-4530-a20e-b02a6e94b0ae"
   }
  },
  {
@@ -10169,7 +10004,11 @@
   "lat": 44.9427741,
   "lon": 26.0212405,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
   }
  },
  {
@@ -10178,7 +10017,11 @@
   "lat": 44.9401123,
   "lon": 26.0247409,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
   }
  },
  {
@@ -10188,7 +10031,7 @@
   "lon": 23.7838854,
   "tags": {
    "amenity": "drinking_water",
-   "image": "https://i.imgur.com/OKmJsbC.jpg"
+   "panoramax": "c5a86817-3c31-4166-943f-6a53fe9bf12d"
   }
  },
  {
@@ -10226,16 +10069,7 @@
   "lon": 25.249626,
   "tags": {
    "amenity": "drinking_water",
-   "image": "https://i.imgur.com/0g9mgnG.jpg"
-  }
- },
- {
-  "type": "node",
-  "id": 9983323817,
-  "lat": 44.4559078,
-  "lon": 26.0843624,
-  "tags": {
-   "amenity": "drinking_water"
+   "panoramax": "e781b80a-1666-499d-94d8-1260177f8e6c"
   }
  },
  {
@@ -10263,6 +10097,20 @@
   "lon": 21.4530104,
   "tags": {
    "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 10021722909,
+  "lat": 45.8388441,
+  "lon": 21.4257889,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "Izvor Cetarna",
+   "seasonal": "no",
+   "wheelchair": "no"
   }
  },
  {
@@ -10304,9 +10152,10 @@
  {
   "type": "node",
   "id": 10086523953,
-  "lat": 46.1199637,
-  "lon": 25.5867207,
+  "lat": 46.1199676,
+  "lon": 25.5866728,
   "tags": {
+   "access": "yes",
    "amenity": "drinking_water",
    "name:hu": "borvízforrás"
   }
@@ -10351,15 +10200,6 @@
  },
  {
   "type": "node",
-  "id": 10216055085,
-  "lat": 47.0548597,
-  "lon": 21.9388669,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 10223547332,
   "lat": 45.769728,
   "lon": 21.2160654,
@@ -10380,17 +10220,25 @@
  {
   "type": "node",
   "id": 10250002481,
-  "lat": 46.0681999,
-  "lon": 23.5688965,
+  "lat": 46.0682118,
+  "lon": 23.5689008,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "check_date": "2024-08-17",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "lit": "yes"
   }
  },
  {
   "type": "node",
   "id": 10257544153,
-  "lat": 47.1793,
-  "lon": 27.5682789,
+  "lat": 47.179246,
+  "lon": 27.5682436,
   "tags": {
    "amenity": "drinking_water",
    "man_made": "water_tap"
@@ -10416,9 +10264,19 @@
  },
  {
   "type": "node",
+  "id": 10298666221,
+  "lat": 47.4356157,
+  "lon": 22.8396677,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
   "id": 10536981167,
-  "lat": 45.7773544,
-  "lon": 21.2655669,
+  "lat": 45.7772842,
+  "lon": 21.2655307,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -10430,6 +10288,17 @@
   "lon": 25.8025688,
   "tags": {
    "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 10559049679,
+  "lat": 44.1177708,
+  "lon": 24.5009931,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "wheelchair": "no"
   }
  },
  {
@@ -10575,8 +10444,8 @@
  {
   "type": "node",
   "id": 10703739313,
-  "lat": 46.9806114,
-  "lon": 26.3113074,
+  "lat": 46.9806072,
+  "lon": 26.3112952,
   "tags": {
    "access": "yes",
    "amenity": "drinking_water",
@@ -10600,6 +10469,15 @@
   "tags": {
    "amenity": "drinking_water",
    "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 10704515816,
+  "lat": 47.1978196,
+  "lon": 22.707158,
+  "tags": {
+   "amenity": "drinking_water"
   }
  },
  {
@@ -10676,7 +10554,11 @@
   "lat": 45.7647079,
   "lon": 21.205468,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "indoor": "no",
+   "man_made": "water_tap"
   }
  },
  {
@@ -10865,8 +10747,8 @@
  {
   "type": "node",
   "id": 10934596922,
-  "lat": 45.7967406,
-  "lon": 24.1519774,
+  "lat": 45.7967387,
+  "lon": 24.1519773,
   "tags": {
    "addr:city": "Sibiu",
    "addr:street": "Piața Mare",
@@ -10877,7 +10759,7 @@
  {
   "type": "node",
   "id": 10934712744,
-  "lat": 45.7966963,
+  "lat": 45.7966982,
   "lon": 24.1519765,
   "tags": {
    "addr:city": "Sibiu",
@@ -10949,10 +10831,12 @@
  {
   "type": "node",
   "id": 10977449613,
-  "lat": 44.8474301,
-  "lon": 24.8494348,
+  "lat": 44.8474128,
+  "lon": 24.8495336,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "seasonal": "yes"
   }
  },
  {
@@ -10979,7 +10863,16 @@
   "lat": 44.4468185,
   "lon": 26.0737685,
   "tags": {
-   "amenity": "drinking_water"
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "yes",
+   "description": "Grup 6 staţii apa potabila filtrata şi răcită şi bineînţeles gratuită.",
+   "fountain": "bubbler",
+   "image": "https://aquaworldline.com/uploads/articles/1764701372_awl_instalare_gara_nord.webp",
+   "operator": "Aqua World Line",
+   "website": "https://aquaworldline.com",
+   "wheelchair": "yes"
   }
  },
  {
@@ -11065,15 +10958,6 @@
   "id": 11044564299,
   "lat": 46.332123,
   "lon": 23.4692009,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 11044638206,
-  "lat": 46.8511079,
-  "lon": 23.0797875,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -11192,7 +11076,8 @@
   "lat": 46.1785696,
   "lon": 21.3339499,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11211,7 +11096,8 @@
   "lat": 46.1779472,
   "lon": 21.3367633,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11229,7 +11115,12 @@
   "lat": 46.1734804,
   "lon": 21.3205794,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "dog": "no",
+   "lit": "yes",
+   "wheelchair": "yes"
   }
  },
  {
@@ -11254,8 +11145,8 @@
  {
   "type": "node",
   "id": 11046835687,
-  "lat": 46.1706494,
-  "lon": 21.3088889,
+  "lat": 46.1706935,
+  "lon": 21.3089002,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -11267,20 +11158,6 @@
   "lon": 21.3256958,
   "tags": {
    "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 11049877819,
-  "lat": 46.2619672,
-  "lon": 24.6511984,
-  "tags": {
-   "amenity": "drinking_water",
-   "capacity": "1",
-   "cold_water": "yes",
-   "dog": "yea",
-   "hot_water": "no",
-   "indoor": "no"
   }
  },
  {
@@ -11326,6 +11203,7 @@
   "lon": 23.434088,
   "tags": {
    "amenity": "drinking_water",
+   "fountain": "bubbler",
    "name": "Fântâna Mireselor"
   }
  },
@@ -11375,7 +11253,8 @@
   "lon": 26.1044158,
   "tags": {
    "addr:street": "Strada Pictor Arthur Verona",
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11384,7 +11263,8 @@
   "lat": 44.4387817,
   "lon": 26.063269,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11393,7 +11273,8 @@
   "lat": 44.4387251,
   "lon": 26.0634505,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11503,8 +11384,8 @@
  {
   "type": "node",
   "id": 11122108644,
-  "lat": 45.85693,
-  "lon": 22.2696626,
+  "lat": 45.8568758,
+  "lon": 22.2697551,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -11538,20 +11419,12 @@
  },
  {
   "type": "node",
-  "id": 11135948559,
-  "lat": 45.760581,
-  "lon": 21.2532851,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 11135972403,
   "lat": 45.7599261,
   "lon": 21.2325047,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "drinking"
   }
  },
  {
@@ -11673,7 +11546,8 @@
   "lat": 46.1739063,
   "lon": 21.317661,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11765,7 +11639,8 @@
   "tags": {
    "amenity": "drinking_water",
    "bottle": "no",
-   "fee": "no"
+   "fee": "no",
+   "fountain": "bubbler"
   }
  },
  {
@@ -11778,6 +11653,7 @@
    "bottle": "yes",
    "covered": "no",
    "fee": "no",
+   "fountain": "bubbler",
    "indoor": "no"
   }
  },
@@ -11869,7 +11745,8 @@
   "lat": 45.7555012,
   "lon": 22.9045415,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -12009,7 +11886,8 @@
   "lat": 45.7818538,
   "lon": 24.1315006,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -12025,8 +11903,8 @@
  {
   "type": "node",
   "id": 11178643356,
-  "lat": 44.8693129,
-  "lon": 24.8722682,
+  "lat": 44.8693374,
+  "lon": 24.8722547,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -12127,7 +12005,8 @@
   "lat": 44.4274656,
   "lon": 26.0930747,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -12154,16 +12033,6 @@
   "lat": 45.0188342,
   "lon": 25.396902,
   "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 11188488171,
-  "lat": 44.1810698,
-  "lon": 28.6498689,
-  "tags": {
-   "access": "yes",
    "amenity": "drinking_water"
   }
  },
@@ -12312,6 +12181,7 @@
   "lat": 46.9723629,
   "lon": 22.3261018,
   "tags": {
+   "access": "private",
    "amenity": "drinking_water"
   }
  },
@@ -12341,7 +12211,8 @@
   "lat": 44.451826,
   "lon": 26.0432126,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
   }
  },
  {
@@ -12470,10 +12341,16 @@
  {
   "type": "node",
   "id": 11522326742,
-  "lat": 45.7266512,
-  "lon": 21.2134221,
+  "lat": 45.7266727,
+  "lon": 21.2134395,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "man_made": "water_tap",
+   "not:tourism:artwork": "yes",
+   "opening_hours": "24/7",
+   "seasonal": "spring;summer;autumn"
   }
  },
  {
@@ -12533,6 +12410,18 @@
  },
  {
   "type": "node",
+  "id": 11752636889,
+  "lat": 45.0775742,
+  "lon": 28.3433861,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "Cișmeaua la Chișteu"
+  }
+ },
+ {
+  "type": "node",
   "id": 11756712843,
   "lat": 47.4373678,
   "lon": 23.8637786,
@@ -12574,6 +12463,12 @@
   "lon": 23.5933854,
   "tags": {
    "amenity": "drinking_water",
+   "bottle": "yes",
+   "check_date": "2024-08-19",
+   "covered": "no",
+   "fee": "no",
+   "indoor": "no",
+   "lit": "yes",
    "man_made": "water_tap"
   }
  },
@@ -12670,30 +12565,8 @@
   "lat": 45.7590592,
   "lon": 21.2035687,
   "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
-  "id": 11837324430,
-  "lat": 45.2077806,
-  "lon": 28.2434416,
-  "tags": {
-   "access": "yes",
    "amenity": "drinking_water",
-   "name": "Cișmeaua Carasan",
-   "natural": "spring"
-  }
- },
- {
-  "type": "node",
-  "id": 11837324453,
-  "lat": 45.2099333,
-  "lon": 28.2446536,
-  "tags": {
-   "amenity": "drinking_water",
-   "name": "Cișmeaua Carasan II",
-   "natural": "spring"
+   "man_made": "water_tap"
   }
  },
  {
@@ -12768,7 +12641,8 @@
   "lat": 46.1707247,
   "lon": 21.3110366,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "wheelchair": "yes"
   }
  },
  {
@@ -12801,8 +12675,8 @@
  {
   "type": "node",
   "id": 11884088269,
-  "lat": 45.8258497,
-  "lon": 25.0345746,
+  "lat": 45.8258861,
+  "lon": 25.0346645,
   "tags": {
    "amenity": "drinking_water"
   }
@@ -12818,20 +12692,12 @@
  },
  {
   "type": "node",
-  "id": 11884562177,
-  "lat": 45.3599498,
-  "lon": 25.5424074,
-  "tags": {
-   "amenity": "drinking_water"
-  }
- },
- {
-  "type": "node",
   "id": 11884597983,
   "lat": 44.4103982,
   "lon": 26.0970646,
   "tags": {
-   "amenity": "drinking_water"
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
   }
  },
  {
@@ -12848,6 +12714,7022 @@
   "id": 11891077927,
   "lat": 45.0584069,
   "lon": 22.8806376,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11898646069,
+  "lat": 45.0806935,
+  "lon": 24.1771968,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11898830648,
+  "lat": 47.6408984,
+  "lon": 26.2551212,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "operator": "Public",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11898891682,
+  "lat": 47.6413737,
+  "lon": 26.2438934,
+  "tags": {
+   "access": "permissive",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "man_made": "water_tap",
+   "operator": "Public",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11898902351,
+  "lat": 47.6407087,
+  "lon": 26.2439846,
+  "tags": {
+   "access": "permissive",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "operator": "Public",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11909431969,
+  "lat": 48.1907146,
+  "lon": 26.935231,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "ceobanu (cotu miculitei)"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11910508851,
+  "lat": 44.1114033,
+  "lon": 24.4999189,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "operator": "Primăria Stoenești",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11910571217,
+  "lat": 44.119324,
+  "lon": 24.5014689,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "operator": "Primăria Stoenești",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11910583399,
+  "lat": 44.1221191,
+  "lon": 24.502197,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "operator": "Primăria Stoenești",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11910589904,
+  "lat": 44.1157566,
+  "lon": 24.4996797,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "operator": "Primăria Stoenești",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11910601117,
+  "lat": 44.1124523,
+  "lon": 24.4991964,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "operator": "Primăria Stoenești",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11910601313,
+  "lat": 44.114577,
+  "lon": 24.4991365,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "operator": "Primăria Stoenești",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11912183289,
+  "lat": 46.1729578,
+  "lon": 21.3111541,
+  "tags": {
+   "access": "private",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "man_made": "water_tap",
+   "seasonal": "spring;summer;autumn"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11916361922,
+  "lat": 44.2912693,
+  "lon": 23.7484691,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11917435111,
+  "lat": 46.474501,
+  "lon": 22.4335946,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11918136720,
+  "lat": 46.5937819,
+  "lon": 22.0317064,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11918136723,
+  "lat": 46.5818654,
+  "lon": 22.3225141,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11918136724,
+  "lat": 46.5840887,
+  "lon": 22.3609936,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11918136725,
+  "lat": 46.5835178,
+  "lon": 22.411896,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11918136726,
+  "lat": 46.565472,
+  "lon": 22.4231724,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11918136727,
+  "lat": 46.5528461,
+  "lon": 22.4282911,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11920040669,
+  "lat": 45.039144,
+  "lon": 25.423957,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11920337569,
+  "lat": 45.463515,
+  "lon": 28.044298,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "no",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11920454469,
+  "lat": 45.086237,
+  "lon": 24.273195,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "description": "Fantana publica cu capac",
+   "dog": "no",
+   "drinking_water": "yes",
+   "name": "Fantana tabara Ocnita"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11920599369,
+  "lat": 44.399477,
+  "lon": 26.097084,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11921436169,
+  "lat": 46.879548,
+  "lon": 24.536463,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11921439069,
+  "lat": 47.161857,
+  "lon": 24.540816,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "description": "Izvor Unirea",
+   "dog": "no",
+   "drinking_water": "yes",
+   "name": "Izvor Unirea"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11921453669,
+  "lat": 47.169281,
+  "lon": 24.838653,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "drinking",
+   "name": "Izvor Colibita"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11922009170,
+  "lat": 44.4191169,
+  "lon": 26.1534314,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "yes",
+   "drinking_water": "yes",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11922027769,
+  "lat": 44.4192867,
+  "lon": 26.1582113,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "yes",
+   "drinking_water": "yes",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11922741769,
+  "lat": 44.439347,
+  "lon": 26.115218,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11923920247,
+  "lat": 45.1472009,
+  "lon": 26.8019649,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924084414,
+  "lat": 44.4706597,
+  "lon": 26.077709,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924101534,
+  "lat": 44.1895204,
+  "lon": 27.3316133,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924122152,
+  "lat": 44.4236166,
+  "lon": 26.0125029,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924128132,
+  "lat": 46.2527718,
+  "lon": 26.7596,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924137823,
+  "lat": 44.4322026,
+  "lon": 26.1404335,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924137824,
+  "lat": 47.1283413,
+  "lon": 24.4967195,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924299789,
+  "lat": 44.4213155,
+  "lon": 26.0327248,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924393554,
+  "lat": 44.4232718,
+  "lon": 26.0252434,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924427595,
+  "lat": 44.4355505,
+  "lon": 26.1136892,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924427596,
+  "lat": 44.4270014,
+  "lon": 26.043705,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924431641,
+  "lat": 44.4187321,
+  "lon": 26.0338727,
+  "tags": {
+   "amenity": "drinking_water",
+   "dog": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924431642,
+  "lat": 44.4192283,
+  "lon": 26.0339022,
+  "tags": {
+   "amenity": "drinking_water",
+   "dog": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924431643,
+  "lat": 44.4340193,
+  "lon": 26.1431104,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924431645,
+  "lat": 44.3169359,
+  "lon": 23.8150254,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924437343,
+  "lat": 45.7550886,
+  "lon": 24.1153796,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924440931,
+  "lat": 44.4213672,
+  "lon": 26.0213368,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924472813,
+  "lat": 44.3194835,
+  "lon": 23.792979,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924472814,
+  "lat": 45.7666015,
+  "lon": 24.1287392,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924499809,
+  "lat": 44.3230901,
+  "lon": 23.8223451,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924502095,
+  "lat": 44.4116492,
+  "lon": 26.0953429,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924502531,
+  "lat": 44.4086882,
+  "lon": 26.0996026,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler",
+   "name": "Țâșnitoare Tineretului"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924502532,
+  "lat": 44.4610295,
+  "lon": 26.0424846,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924503575,
+  "lat": 44.4108382,
+  "lon": 26.0999205,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924506706,
+  "lat": 44.3252776,
+  "lon": 23.8117035,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11924511462,
+  "lat": 45.7559901,
+  "lon": 24.1132028,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925451969,
+  "lat": 44.453967,
+  "lon": 26.146267,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925452070,
+  "lat": 44.440944,
+  "lon": 26.184601,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925455670,
+  "lat": 44.4646227,
+  "lon": 26.1321649,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925457070,
+  "lat": 44.476687,
+  "lon": 26.165448,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925459269,
+  "lat": 44.437907,
+  "lon": 26.140871,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925464369,
+  "lat": 44.4561,
+  "lon": 26.127028,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925473069,
+  "lat": 44.476804,
+  "lon": 26.150712,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925634869,
+  "lat": 44.46299,
+  "lon": 26.145519,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925635569,
+  "lat": 44.443145,
+  "lon": 26.14241,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925642369,
+  "lat": 44.45579,
+  "lon": 26.109223,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925644669,
+  "lat": 44.433311,
+  "lon": 26.154402,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11925667569,
+  "lat": 44.467527,
+  "lon": 26.137456,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11926154937,
+  "lat": 46.261976,
+  "lon": 24.6512331,
+  "tags": {
+   "amenity": "drinking_water",
+   "capacity": "1",
+   "cold_water": "yes",
+   "dog": "yes",
+   "fountain": "drinking",
+   "hot_water": "no",
+   "indoor": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11927784169,
+  "lat": 46.2484472,
+  "lon": 26.760006,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "drinking",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11927799569,
+  "lat": 46.248831,
+  "lon": 26.767175,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "no",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11928326869,
+  "lat": 47.0551508,
+  "lon": 21.9454594,
+  "tags": {
+   "access": "yes",
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "apa potabila",
+   "operator": "CAO",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11928326870,
+  "lat": 47.0527668,
+  "lon": 21.939419,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11928330617,
+  "lat": 47.0443118,
+  "lon": 21.9211886,
+  "tags": {
+   "access": "yes",
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "apa potabila",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11928332233,
+  "lat": 47.0425304,
+  "lon": 21.9193581,
+  "tags": {
+   "access": "yes",
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "apa potabila",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11933203695,
+  "lat": 44.3138273,
+  "lon": 23.7932717,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11933203696,
+  "lat": 44.3065711,
+  "lon": 23.7938202,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11936966504,
+  "lat": 47.5221557,
+  "lon": 22.1317201,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11936966505,
+  "lat": 47.5230724,
+  "lon": 22.1298908,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11939466969,
+  "lat": 45.032954,
+  "lon": 24.674751,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11939828269,
+  "lat": 46.5686762,
+  "lon": 26.9104793,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "seasonal": "on"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11942167369,
+  "lat": 45.221205,
+  "lon": 26.050778,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11953534169,
+  "lat": 44.453935,
+  "lon": 26.100725,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11953534269,
+  "lat": 44.448223,
+  "lon": 26.100849,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11953626382,
+  "lat": 47.0617895,
+  "lon": 21.9382533,
+  "tags": {
+   "access": "yes",
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11958493769,
+  "lat": 44.4189328,
+  "lon": 26.0059756,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Apa potabilă",
+   "name:ro": "Parcul Brâncuși"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11962425069,
+  "lat": 44.4190202,
+  "lon": 26.0070799,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "apă potabilă"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11968297846,
+  "lat": 47.0706369,
+  "lon": 21.9312462,
+  "tags": {
+   "access": "yes",
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11974884574,
+  "lat": 47.8698875,
+  "lon": 25.6147365,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "capacity": "2",
+   "operator": "CFR Călători"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11987533031,
+  "lat": 44.329136,
+  "lon": 23.8164445,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11987988292,
+  "lat": 45.7089237,
+  "lon": 22.6845743,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11989847670,
+  "lat": 44.3835456,
+  "lon": 25.3901676,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11991503817,
+  "lat": 44.2988213,
+  "lon": 23.8029959,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11991503818,
+  "lat": 44.3008741,
+  "lon": 23.7997478,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11991503820,
+  "lat": 44.2998965,
+  "lon": 23.8054094,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11992463469,
+  "lat": 44.4270028,
+  "lon": 26.0545682,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11992482469,
+  "lat": 44.426264,
+  "lon": 26.054316,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "drinking",
+   "seasonal": "on"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11992488971,
+  "lat": 44.424551,
+  "lon": 26.036672,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11992493069,
+  "lat": 44.425394,
+  "lon": 26.03726,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11992792769,
+  "lat": 44.803785,
+  "lon": 22.969132,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11992913169,
+  "lat": 44.4331697,
+  "lon": 26.0846686,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993163572,
+  "lat": 44.298027,
+  "lon": 23.8043541,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993163573,
+  "lat": 44.2999008,
+  "lon": 23.8104609,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993163574,
+  "lat": 44.2987213,
+  "lon": 23.8060847,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993163575,
+  "lat": 44.3009423,
+  "lon": 23.8069039,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993163576,
+  "lat": 44.3002422,
+  "lon": 23.7996683,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993163578,
+  "lat": 44.2982747,
+  "lon": 23.8026196,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993540269,
+  "lat": 47.1508587,
+  "lon": 27.5866718,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "drinking",
+   "seasonal": "on"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11993727232,
+  "lat": 47.0693495,
+  "lon": 21.9357257,
+  "tags": {
+   "access": "yes",
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO",
+   "winter_service": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11997652869,
+  "lat": 45.434742,
+  "lon": 24.6216826,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11998692153,
+  "lat": 44.3020355,
+  "lon": 23.8013971,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11998692156,
+  "lat": 44.3009669,
+  "lon": 23.8106997,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11998692158,
+  "lat": 44.3020917,
+  "lon": 23.8065093,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999427070,
+  "lat": 45.638059,
+  "lon": 24.6122303,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965706,
+  "lat": 44.4887245,
+  "lon": 26.1715988,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Parc Tudor Vladimirescu",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965707,
+  "lat": 44.4339655,
+  "lon": 26.0435524,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Iuliu Maniu lângă Bloc R 2 (loc de joacă)",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965708,
+  "lat": 44.4393734,
+  "lon": 26.0062774,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Strămoșilor, nr. 7, bl. P26",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965709,
+  "lat": 44.4318344,
+  "lon": 25.9899396,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Preciziei 18",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965710,
+  "lat": 44.4378165,
+  "lon": 26.0140141,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Strada Apusului nr. 50",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965711,
+  "lat": 44.4338316,
+  "lon": 25.9956855,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bulevardul Iuliu Maniu x Strada Vijeliei",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965712,
+  "lat": 44.4208926,
+  "lon": 26.0179628,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Valea Ialomiței nr. 1",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965714,
+  "lat": 44.4141715,
+  "lon": 26.0190672,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Al. Istru nr. 2A bl. A14D",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965715,
+  "lat": 44.4195397,
+  "lon": 26.0155759,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Al. Parva nr. 5 bl. D23B",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965716,
+  "lat": 44.41866,
+  "lon": 26.019714,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Drumul Taberei nr. 94 bl. S19",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965718,
+  "lat": 44.4165436,
+  "lon": 26.0212294,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Drumul Taberei nr. 98, bl. C2",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965719,
+  "lat": 44.4150546,
+  "lon": 26.0272383,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Valea lui Mihai nr. 9 – Liceul Lovinescu",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965720,
+  "lat": 44.4200644,
+  "lon": 26.0322107,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Parcul Drumul Taberei",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965722,
+  "lat": 44.4175571,
+  "lon": 26.0256113,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Peștera Scărișoara nr. 2",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965723,
+  "lat": 44.4192707,
+  "lon": 26.0391914,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Al. Compozitorilor nr. 22, bl. F11",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965725,
+  "lat": 44.4198939,
+  "lon": 26.0478538,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Str. Sibiu nr. 18, bl. 813",
+   "fountain": "bubbler",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965726,
+  "lat": 44.4197648,
+  "lon": 26.0376025,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Strada Bozieni, loc de joacă",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965728,
+  "lat": 44.4204742,
+  "lon": 26.0383154,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Aleea Valea Prahovei",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965729,
+  "lat": 44.4203213,
+  "lon": 26.058717,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Drumul Sării nr. 11–17",
+   "fee": "no",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965731,
+  "lat": 44.4258775,
+  "lon": 26.0496948,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Aleea Bistra nr 3",
+   "fountain": "bubbler",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965732,
+  "lat": 44.4273636,
+  "lon": 26.0563258,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Intr. Drumul Taberei nr.2-4 bl.I",
+   "fountain": "bubbler",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965733,
+  "lat": 44.4271983,
+  "lon": 26.0504395,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Str. Mihaela Ruxandra Marcu 3, bl. 108",
+   "fountain": "bubbler",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965734,
+  "lat": 44.4270522,
+  "lon": 26.0554336,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bulevardul General Paul Teodorescu 11",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965735,
+  "lat": 44.4267102,
+  "lon": 26.0523856,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Aleea Poiana Mare 8, Bloc B9",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965738,
+  "lat": 44.427374,
+  "lon": 26.0421779,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Timișoara 31",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965739,
+  "lat": 44.4254439,
+  "lon": 26.0461975,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Sibiu, nr. 4, bl. OD2",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965740,
+  "lat": 44.4265281,
+  "lon": 26.0354095,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Aleea Bucsenesti nr. 3",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965742,
+  "lat": 44.4231041,
+  "lon": 26.0470797,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Str. Sibiu nr. 6, bl. E23",
+   "fountain": "bubbler",
+   "source": "local knowledge"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965743,
+  "lat": 44.4255984,
+  "lon": 26.04408,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Pravăț, nr. 4",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965744,
+  "lat": 44.4285978,
+  "lon": 26.0438234,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Parcul Timișoara nr. 10"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965745,
+  "lat": 44.4236418,
+  "lon": 26.0389856,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Drumul Taberei nr.38 bl.OD4",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965746,
+  "lat": 44.4246969,
+  "lon": 26.0391162,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Pravăț, nr. 20, bl. P9",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965747,
+  "lat": 44.42394,
+  "lon": 26.040861,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Drumul Taberei nr.34 bl.T3",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965748,
+  "lat": 44.422318,
+  "lon": 26.044089,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Obcina Mare nr. 4",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965749,
+  "lat": 44.4257413,
+  "lon": 26.0368616,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Al. Valea Florilor, nr. 8, bl. Z10",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965750,
+  "lat": 44.4249865,
+  "lon": 26.0360642,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Al. Valea Florilor nr. 4, bl. P10",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965751,
+  "lat": 44.4265616,
+  "lon": 26.0470021,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Sibiu nr.2-4 bl.OD1",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965752,
+  "lat": 44.4264151,
+  "lon": 26.0324488,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Brașov nr. 12 bl. 1S14 (șahiști)",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965753,
+  "lat": 44.4243126,
+  "lon": 26.0304251,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Al. Poiana Muntelui nr. 2",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965754,
+  "lat": 44.4267379,
+  "lon": 26.0243356,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Timișoara x Str. Leaota (skate park)"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965755,
+  "lat": 44.4232252,
+  "lon": 26.0312154,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Drumul Taberei nr 54",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965757,
+  "lat": 44.4238009,
+  "lon": 26.0268825,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Drumul Taberei, nr. 66, bl. OS6  (Mega Image - spate)",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965758,
+  "lat": 44.4258281,
+  "lon": 26.0190156,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Timișoara nr. 71, bl. M47"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965759,
+  "lat": 44.4238887,
+  "lon": 26.0333686,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Brașov, nr. 20, bl. OD1",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965761,
+  "lat": 44.4265558,
+  "lon": 26.0300635,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bdul Timișoara nr. 55",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965762,
+  "lat": 44.4261302,
+  "lon": 26.0284271,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Timișoara, nr. 61 a",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965763,
+  "lat": 44.4318774,
+  "lon": 26.0163741,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Mohorului nr. 3, bl. 141",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965764,
+  "lat": 44.4301068,
+  "lon": 26.0174989,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Moinești x str. Murguța"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965765,
+  "lat": 44.4340872,
+  "lon": 26.0067917,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Parcul Păcii – Bdul Iuliu Maniu nr. 220",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965766,
+  "lat": 44.4319857,
+  "lon": 26.0073848,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Str. Oboga x Str. Ierbei",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965767,
+  "lat": 44.4316785,
+  "lon": 26.0350679,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Parcul Liniei",
+   "fountain": "bubbler",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999965768,
+  "lat": 44.4319783,
+  "lon": 26.0333375,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Strada Lujerului nr.35",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969869,
+  "lat": 44.4330313,
+  "lon": 26.0274534,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Centurii x Aleea Zorelelor",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969870,
+  "lat": 44.44028,
+  "lon": 26.0335743,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Orșova nr. 5, bl. D5",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969871,
+  "lat": 44.4385112,
+  "lon": 26.0322332,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Strada Veteranilor nr. 19, bl. B8",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969872,
+  "lat": 44.4373648,
+  "lon": 26.031188,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bulevardul Uverturii nr. 71-73, bl. 11",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969873,
+  "lat": 44.4346967,
+  "lon": 26.036635,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Iuliu Maniu, nr. 18",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969875,
+  "lat": 44.4345807,
+  "lon": 26.0355608,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Iuliu Maniu nr. 22 A (Spate Lujerului)",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969876,
+  "lat": 44.4362662,
+  "lon": 26.0330704,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Str. Partizanilor nr. 3, bl. M10",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969877,
+  "lat": 44.4499836,
+  "lon": 26.0428954,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Parcul Crângași",
+   "fountain": "bubbler",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969878,
+  "lat": 44.4529901,
+  "lon": 26.0477389,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "source": "survey",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969879,
+  "lat": 44.4533983,
+  "lon": 26.0559439,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Parcul \"Nicolae Filimon\"",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969881,
+  "lat": 44.4552355,
+  "lon": 26.0432364,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "description": "Strada Nucșoara nr. 8",
+   "fee": "no",
+   "indoor": "no",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969882,
+  "lat": 44.4565251,
+  "lon": 26.0459317,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Strada Vintilă Mihăilescu nr. 18",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969883,
+  "lat": 44.4555821,
+  "lon": 26.0430076,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "description": "Strada Nucșoara nr. 20",
+   "fee": "no",
+   "indoor": "no",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969884,
+  "lat": 44.4572746,
+  "lon": 26.0503485,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Strada Tabla Buții, nr. 62-70",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969885,
+  "lat": 44.4557544,
+  "lon": 26.0443627,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "description": "Bulevardul Constructorilor 29, bl. 29",
+   "fee": "no",
+   "indoor": "no",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969886,
+  "lat": 44.4632946,
+  "lon": 26.0408201,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Bd. Constructorilor nr. 2, bl. A4",
+   "source": "https://www.google.com/maps/d/viewer?mid=1kP8mcSMXDLqrSniVBIIqZMtj_c0RMEw"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969887,
+  "lat": 44.4648388,
+  "lon": 26.0193354,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Intrarea Drumul la Roşu"
+  }
+ },
+ {
+  "type": "node",
+  "id": 11999969888,
+  "lat": 44.4699929,
+  "lon": 26.0226081,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Calea Giulești (capăt tramvai nr. 11)"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12002651871,
+  "lat": 44.426509,
+  "lon": 26.158772,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "dog": "yes",
+   "drinking_water": "yes",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12003595891,
+  "lat": 44.3176636,
+  "lon": 23.7945579,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12033657169,
+  "lat": 44.951261,
+  "lon": 26.002021,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working_test:date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12035613236,
+  "lat": 46.7719198,
+  "lon": 23.5884424,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12043843578,
+  "lat": 45.0038729,
+  "lon": 28.7494194,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmeaua Rândunica"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12044760869,
+  "lat": 44.952909,
+  "lon": 25.998588,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12044770269,
+  "lat": 44.952936,
+  "lon": 25.998518,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055918660,
+  "lat": 46.6068224,
+  "lon": 23.2839289,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055918662,
+  "lat": 46.5558029,
+  "lon": 23.327014,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055918664,
+  "lat": 46.5746543,
+  "lon": 23.3711137,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055918666,
+  "lat": 46.4934285,
+  "lon": 23.4566938,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055942673,
+  "lat": 46.1717666,
+  "lon": 22.9885831,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055942674,
+  "lat": 46.0123804,
+  "lon": 23.1499317,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055942677,
+  "lat": 45.9728256,
+  "lon": 23.0440671,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12055942678,
+  "lat": 45.9718875,
+  "lon": 23.0421323,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12056764190,
+  "lat": 44.9410615,
+  "lon": 26.0267338,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12056793437,
+  "lat": 44.9344171,
+  "lon": 25.9855072,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12056803869,
+  "lat": 44.463306,
+  "lon": 26.153984,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12056833077,
+  "lat": 44.9314945,
+  "lon": 26.0148835,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-08-19"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12056838307,
+  "lat": 44.9247383,
+  "lon": 25.9972244,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12056864372,
+  "lat": 44.9281518,
+  "lon": 25.9974659,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12069411344,
+  "lat": 46.3045438,
+  "lon": 25.2882047,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12071328969,
+  "lat": 46.3106709,
+  "lon": 22.9658079,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12071328970,
+  "lat": 46.2839303,
+  "lon": 22.599722,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12071328971,
+  "lat": 46.3070394,
+  "lon": 22.6212716,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12071483010,
+  "lat": 46.2906784,
+  "lon": 22.21995,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12071483012,
+  "lat": 46.2340832,
+  "lon": 22.0586121,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12071483013,
+  "lat": 46.2299956,
+  "lon": 22.0595642,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12072172995,
+  "lat": 45.8051669,
+  "lon": 21.2573983,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12073361011,
+  "lat": 45.6647622,
+  "lon": 21.480774,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12075014669,
+  "lat": 45.9809348,
+  "lon": 21.5240933,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_well",
+   "pump": "manual"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12080872077,
+  "lat": 45.1979943,
+  "lon": 28.4510948,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Fântâna Bădilei"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12082631182,
+  "lat": 46.8177072,
+  "lon": 22.4235408,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12082631231,
+  "lat": 46.584601,
+  "lon": 22.9194493,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12082631232,
+  "lat": 46.5899241,
+  "lon": 22.9158464,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12084951932,
+  "lat": 44.9264939,
+  "lon": 25.4605069,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12084962903,
+  "lat": 44.9262602,
+  "lon": 25.4610761,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12086992262,
+  "lat": 44.9278722,
+  "lon": 26.0265049,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "working:test_date": "2025-06-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12091920392,
+  "lat": 45.246712,
+  "lon": 24.3382815,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Izvorul 4",
+   "name:hu": "4-as forrás"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12091920393,
+  "lat": 45.246725,
+  "lon": 24.338276,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Izvorul 5",
+   "name:hu": "5-as forrás"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12091920394,
+  "lat": 45.2467381,
+  "lon": 24.3382706,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Izvorul 6",
+   "name:hu": "6-as forrás"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12092190769,
+  "lat": 46.3403911,
+  "lon": 21.2982346,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12092874217,
+  "lat": 47.0520643,
+  "lon": 21.9446116,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12095761273,
+  "lat": 46.7192319,
+  "lon": 22.4615534,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12095761274,
+  "lat": 46.7047582,
+  "lon": 22.4971423,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12096921778,
+  "lat": 47.7931939,
+  "lon": 22.8746962,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12096970856,
+  "lat": 47.7897569,
+  "lon": 22.8738116,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12096973631,
+  "lat": 47.7931413,
+  "lon": 22.875027,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12100136452,
+  "lat": 45.3552205,
+  "lon": 25.5527509,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "no",
+   "fee": "no",
+   "indoor": "no",
+   "lit": "yes",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12100829762,
+  "lat": 46.8570553,
+  "lon": 22.9167959,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12100829763,
+  "lat": 46.8261046,
+  "lon": 22.9841321,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12101844219,
+  "lat": 47.7932736,
+  "lon": 24.0932249,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12101852156,
+  "lat": 47.7929868,
+  "lon": 24.0917485,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12108065241,
+  "lat": 46.60397,
+  "lon": 25.0820739,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12114273233,
+  "lat": 46.0933209,
+  "lon": 25.6568721,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "name": "izvor apă minerală",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12115506961,
+  "lat": 45.5969152,
+  "lon": 25.4717592,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12115872600,
+  "lat": 45.7319864,
+  "lon": 21.2091239,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12118351661,
+  "lat": 46.7197382,
+  "lon": 23.5808203,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bottle_refill"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12121803525,
+  "lat": 46.7621491,
+  "lon": 23.5880659,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "check_date": "2024-08-20",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "lit": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12121982355,
+  "lat": 46.9845998,
+  "lon": 23.0474543,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12127633053,
+  "lat": 43.8223927,
+  "lon": 28.5818989,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12127683838,
+  "lat": 43.8226881,
+  "lon": 28.5871845,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12128972671,
+  "lat": 44.4504066,
+  "lon": 26.0673535,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12137364471,
+  "lat": 45.1749815,
+  "lon": 29.3577585,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12137523492,
+  "lat": 45.781097,
+  "lon": 25.211415,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12137530012,
+  "lat": 45.7826696,
+  "lon": 25.2108853,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12137530020,
+  "lat": 45.7853192,
+  "lon": 25.2071003,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12137530028,
+  "lat": 45.7872242,
+  "lon": 25.2058764,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12138334538,
+  "lat": 46.1388352,
+  "lon": 23.3682284,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12143536261,
+  "lat": 44.176187,
+  "lon": 28.6515537,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12143555093,
+  "lat": 44.1762166,
+  "lon": 28.6508762,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12143555339,
+  "lat": 44.170664,
+  "lon": 28.6618614,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "not working but freshly painted on 2024-08-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12143596908,
+  "lat": 44.0579693,
+  "lon": 28.6321507,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12143599309,
+  "lat": 44.1789895,
+  "lon": 28.6485729,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "not working on 2024-08-23"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12143600662,
+  "lat": 44.1707236,
+  "lon": 28.6622882,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12146581705,
+  "lat": 45.6408428,
+  "lon": 25.6142765,
+  "tags": {
+   "amenity": "drinking_water",
+   "description": "Cişmea",
+   "indoor": "no",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12147634020,
+  "lat": 46.6427768,
+  "lon": 24.6341534,
+  "tags": {
+   "amenity": "drinking_water",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12147667319,
+  "lat": 46.6922663,
+  "lon": 22.8765858,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12147693523,
+  "lat": 46.6910955,
+  "lon": 22.8801196,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12155643477,
+  "lat": 44.4533791,
+  "lon": 26.0485314,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "source": "survey",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12155643478,
+  "lat": 44.4535035,
+  "lon": 26.0496111,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12155888047,
+  "lat": 44.4520892,
+  "lon": 26.0438736,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12157352369,
+  "lat": 45.381895,
+  "lon": 22.7600264,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "name": "Izvorul Rece",
+   "source": "stream"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12169599952,
+  "lat": 44.7588664,
+  "lon": 22.4712966,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "name": "Fântână"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12169599995,
+  "lat": 44.7570986,
+  "lon": 22.4730526,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "name": "Fântână"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12214573086,
+  "lat": 44.4323109,
+  "lon": 26.1040677,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12215517701,
+  "lat": 44.9044678,
+  "lon": 22.366034,
+  "tags": {
+   "amenity": "drinking_water",
+   "outdoor_seating": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12216661552,
+  "lat": 45.7536887,
+  "lon": 21.2322807,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "not:tourism:artwork": "yes",
+   "opening_hours": "24/7"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12230342188,
+  "lat": 47.4638705,
+  "lon": 22.9375032,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12241019807,
+  "lat": 45.4279017,
+  "lon": 23.9103095,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12243648171,
+  "lat": 44.4591213,
+  "lon": 26.0767811,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "source": "survey"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12243751965,
+  "lat": 44.4588982,
+  "lon": 26.076587,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "covered": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "indoor": "no",
+   "source": "survey"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12259298693,
+  "lat": 45.3414236,
+  "lon": 21.7753589,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12270445680,
+  "lat": 44.0391293,
+  "lon": 27.5626995,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmeaua Mare"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12270445681,
+  "lat": 44.0448721,
+  "lon": 27.5599072,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmeaua de Jos"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12270518112,
+  "lat": 44.0840103,
+  "lon": 27.3431423,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Fântâna Almălău"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12299722784,
+  "lat": 46.2177566,
+  "lon": 23.6786711,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "description": "Truck Drivers' Spring",
+   "fee": "no",
+   "wheelchair": "limited",
+   "wikimedia_commons": "File:Izvor_Teius_DN1.jpg"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12304265060,
+  "lat": 45.3551358,
+  "lon": 25.5492879,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12309173437,
+  "lat": 44.2065531,
+  "lon": 23.7962902,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12309173438,
+  "lat": 44.1965057,
+  "lon": 23.8039217,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12309173439,
+  "lat": 44.1940187,
+  "lon": 23.8066556,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12314277977,
+  "lat": 45.7630325,
+  "lon": 21.1894174,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "man_made": "water_tap",
+   "operator": "Aquatim"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12348851207,
+  "lat": 44.4679194,
+  "lon": 26.1480407,
+  "tags": {
+   "amenity": "drinking_water",
+   "capacity": "1",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12375892031,
+  "lat": 44.8329587,
+  "lon": 24.8335922,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12477106053,
+  "lat": 46.1790835,
+  "lon": 27.2143784,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12487083962,
+  "lat": 45.7487935,
+  "lon": 21.2235442,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12487083968,
+  "lat": 45.7489828,
+  "lon": 21.2249613,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12489468268,
+  "lat": 44.4644153,
+  "lon": 26.131804,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "drinking_water": "yes",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12489468272,
+  "lat": 44.4647729,
+  "lon": 26.1327261,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12489786211,
+  "lat": 44.463939,
+  "lon": 26.1232616,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "fee": "no",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12489786212,
+  "lat": 44.4646088,
+  "lon": 26.124786,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "fee": "no",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12489786238,
+  "lat": 44.4637019,
+  "lon": 26.1336001,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "drinking_water": "yes",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12489786239,
+  "lat": 44.4637371,
+  "lon": 26.1334784,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "drinking_water": "yes",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12532050308,
+  "lat": 47.0440358,
+  "lon": 21.7271437,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12549112801,
+  "lat": 45.7999866,
+  "lon": 21.4628609,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12570577975,
+  "lat": 46.3735484,
+  "lon": 21.7611317,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12573237525,
+  "lat": 47.6477412,
+  "lon": 23.5534497,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12671233245,
+  "lat": 44.432419,
+  "lon": 25.3572141,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12672652153,
+  "lat": 47.1155435,
+  "lon": 26.8045231,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "no",
+   "dog": "yes",
+   "fee": "no",
+   "fountain": "drinking",
+   "indoor": "no",
+   "name": "Treuca Luncasi",
+   "operator": "Nimeni",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12698936904,
+  "lat": 46.6662669,
+  "lon": 22.3507763,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Arteziana"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12705176498,
+  "lat": 46.5800717,
+  "lon": 26.0650968,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12726451557,
+  "lat": 44.3307824,
+  "lon": 23.7814763,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12759233919,
+  "lat": 47.7516247,
+  "lon": 23.9036147,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12799698316,
+  "lat": 43.9076678,
+  "lon": 25.4622921,
+  "tags": {
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12806451408,
+  "lat": 45.8827256,
+  "lon": 22.9051595,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12806753801,
+  "lat": 43.890996,
+  "lon": 25.9684578,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Piață"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12812455710,
+  "lat": 45.7601804,
+  "lon": 22.9091807,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12812456775,
+  "lat": 45.886168,
+  "lon": 22.89953,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "capacity": "3",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12821303528,
+  "lat": 45.8827944,
+  "lon": 22.89321,
+  "tags": {
+   "amenity": "drinking_water",
+   "building": "roof",
+   "disused": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12830950802,
+  "lat": 44.415617,
+  "lon": 26.1792176,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12847265802,
+  "lat": 45.7734073,
+  "lon": 22.463661,
+  "tags": {
+   "amenity": "drinking_water",
+   "name:hu": "Valea Mare patak völgye"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12853537033,
+  "lat": 45.956893,
+  "lon": 26.5752713,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12860638300,
+  "lat": 46.5704256,
+  "lon": 26.9122457,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "seasonal": "on"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12860662901,
+  "lat": 46.5702958,
+  "lon": 26.9122717,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "no",
+   "dog": "no",
+   "drinking_water": "yes",
+   "seasonal": "on"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12875358251,
+  "lat": 45.6288633,
+  "lon": 25.5747982,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "Puțul lui Bărbier",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12897044491,
+  "lat": 47.6567279,
+  "lon": 26.4217007,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_well",
+   "pump": "manual"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12897282406,
+  "lat": 47.6553841,
+  "lon": 26.4215712,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_well",
+   "pump": "manual"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12905465662,
+  "lat": 45.4559897,
+  "lon": 28.0135274,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12925646291,
+  "lat": 44.4192975,
+  "lon": 26.1889332,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12946368086,
+  "lat": 46.0006463,
+  "lon": 26.1345515,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12959085415,
+  "lat": 45.3497519,
+  "lon": 22.8822564,
+  "tags": {
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12962270272,
+  "lat": 45.7522073,
+  "lon": 21.190454,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12962279850,
+  "lat": 45.7551495,
+  "lon": 21.1885788,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12971747935,
+  "lat": 44.315105,
+  "lon": 22.6576143,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12979425791,
+  "lat": 44.2664434,
+  "lon": 23.6256541,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12980235517,
+  "lat": 45.6674654,
+  "lon": 21.8014776,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "no",
+   "fee": "no",
+   "indoor": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12983445164,
+  "lat": 45.7549849,
+  "lon": 21.200913,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 12999679788,
+  "lat": 47.3259941,
+  "lon": 25.2788406,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13003981978,
+  "lat": 44.4677789,
+  "lon": 26.0857758,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13006575179,
+  "lat": 47.6822284,
+  "lon": 22.4659242,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13013799952,
+  "lat": 47.8241499,
+  "lon": 24.0405267,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13031022481,
+  "lat": 45.6997427,
+  "lon": 21.5607817,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13031044921,
+  "lat": 47.06691,
+  "lon": 21.9059361,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13031052056,
+  "lat": 47.066373,
+  "lon": 21.9092564,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13031077744,
+  "lat": 47.0431744,
+  "lon": 21.9584153,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13031078214,
+  "lat": 47.0320126,
+  "lon": 21.9554417,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033205657,
+  "lat": 47.0880658,
+  "lon": 21.9232524,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033205661,
+  "lat": 47.0686589,
+  "lon": 21.9275606,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033205662,
+  "lat": 47.0689979,
+  "lon": 21.9235724,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033205663,
+  "lat": 47.0612142,
+  "lon": 21.9377884,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033205664,
+  "lat": 47.0453364,
+  "lon": 21.9553056,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033205665,
+  "lat": 47.053011,
+  "lon": 21.9540899,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033217338,
+  "lat": 46.9930393,
+  "lon": 21.9729915,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033217341,
+  "lat": 47.0539298,
+  "lon": 21.9439122,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13033245905,
+  "lat": 47.0539343,
+  "lon": 21.9345113,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13036702175,
+  "lat": 47.0564276,
+  "lon": 21.9175475,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13036784139,
+  "lat": 47.0577202,
+  "lon": 21.9351416,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13037786012,
+  "lat": 44.6646917,
+  "lon": 21.6989543,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038501287,
+  "lat": 47.0505348,
+  "lon": 21.9245688,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038501288,
+  "lat": 47.0508818,
+  "lon": 21.9205752,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038504161,
+  "lat": 47.0507726,
+  "lon": 21.9077821,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038547411,
+  "lat": 47.0501625,
+  "lon": 21.9081449,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038584645,
+  "lat": 47.0692542,
+  "lon": 21.9190867,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038586914,
+  "lat": 47.0538773,
+  "lon": 21.9008207,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13038590219,
+  "lat": 47.051755,
+  "lon": 21.90734,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13042848268,
+  "lat": 44.2299545,
+  "lon": 23.6156563,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13060769873,
+  "lat": 45.3470486,
+  "lon": 24.2745004,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13061586877,
+  "lat": 45.7173184,
+  "lon": 21.2364831,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13061718157,
+  "lat": 45.729155,
+  "lon": 21.2274849,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13073781559,
+  "lat": 45.6358825,
+  "lon": 25.5802891,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13089170535,
+  "lat": 46.5565179,
+  "lon": 23.9080806,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13090569494,
+  "lat": 45.4205288,
+  "lon": 22.2084684,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13096698684,
+  "lat": 46.5736817,
+  "lon": 23.7844928,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13096715165,
+  "lat": 46.5729593,
+  "lon": 23.785788,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13098039264,
+  "lat": 45.6607393,
+  "lon": 21.7947457,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "no",
+   "fee": "no",
+   "indoor": "no",
+   "lit": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409901,
+  "lat": 47.0430927,
+  "lon": 21.9347945,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409902,
+  "lat": 47.0348888,
+  "lon": 21.9510933,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409903,
+  "lat": 47.0272145,
+  "lon": 21.9523238,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409904,
+  "lat": 47.1020827,
+  "lon": 21.8995815,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409905,
+  "lat": 47.1024091,
+  "lon": 21.8996921,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409906,
+  "lat": 47.0755699,
+  "lon": 21.9266963,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409907,
+  "lat": 47.0673174,
+  "lon": 21.930189,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409909,
+  "lat": 47.0506222,
+  "lon": 21.9461329,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409910,
+  "lat": 47.0398745,
+  "lon": 21.9491055,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409911,
+  "lat": 47.0392202,
+  "lon": 21.9449041,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409912,
+  "lat": 47.039137,
+  "lon": 21.9466207,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409913,
+  "lat": 47.0395232,
+  "lon": 21.9513877,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409914,
+  "lat": 47.0396402,
+  "lon": 21.9509746,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409915,
+  "lat": 47.0785681,
+  "lon": 21.9177266,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409916,
+  "lat": 47.0719691,
+  "lon": 21.9230322,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409917,
+  "lat": 47.0722689,
+  "lon": 21.9235764,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409918,
+  "lat": 47.0717288,
+  "lon": 21.9243808,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409919,
+  "lat": 47.0739485,
+  "lon": 21.9227128,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13100409920,
+  "lat": 47.051795,
+  "lon": 21.9059165,
+  "tags": {
+   "addr:city": "Oradea",
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13103071555,
+  "lat": 45.8498469,
+  "lon": 21.2625427,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13112338402,
+  "lat": 47.2731265,
+  "lon": 25.8859883,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13112559820,
+  "lat": 46.8529456,
+  "lon": 27.9367136,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "unknown"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13114797835,
+  "lat": 45.1367329,
+  "lon": 24.0247828,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13114797836,
+  "lat": 45.1363012,
+  "lon": 24.0255406,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "name": "Cișmea"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13115004420,
+  "lat": 45.1328557,
+  "lon": 24.0322345,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "name": "Cișmea"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13120838113,
+  "lat": 47.0644133,
+  "lon": 21.9536691,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "apa potabila",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13124673603,
+  "lat": 44.1930798,
+  "lon": 26.4571693,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13132505101,
+  "lat": 46.9281251,
+  "lon": 26.3515721,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13157911981,
+  "lat": 44.4342949,
+  "lon": 26.0879954,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13169871445,
+  "lat": 45.0144453,
+  "lon": 28.3786795,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13176983915,
+  "lat": 44.4316424,
+  "lon": 26.0387952,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13176983916,
+  "lat": 44.4319752,
+  "lon": 26.0417293,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13176983917,
+  "lat": 44.4318575,
+  "lon": 26.0438958,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13185531829,
+  "lat": 46.2557071,
+  "lon": 25.8855218,
+  "tags": {
+   "amenity": "drinking_water",
+   "fixme": "Check the spring, taste if it is a borvíz."
+  }
+ },
+ {
+  "type": "node",
+  "id": 13194012971,
+  "lat": 45.1398655,
+  "lon": 28.2525896,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13198001912,
+  "lat": 45.7300607,
+  "lon": 21.2647133,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13198064326,
+  "lat": 45.7538664,
+  "lon": 21.2567567,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13206725001,
+  "lat": 47.6838512,
+  "lon": 22.4666061,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13208430436,
+  "lat": 45.7522968,
+  "lon": 21.2362379,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13208436856,
+  "lat": 45.751958,
+  "lon": 21.2363503,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13208470154,
+  "lat": 45.7533532,
+  "lon": 21.2308512,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13238901844,
+  "lat": 45.753898,
+  "lon": 21.229048,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13249636937,
+  "lat": 45.2573189,
+  "lon": 21.2665542,
+  "tags": {
+   "amenity": "drinking_water",
+   "charge": "0.50 RON",
+   "fee": "yes",
+   "fountain": "bottle_refill"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13249988970,
+  "lat": 45.8021705,
+  "lon": 24.1389491,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13249988971,
+  "lat": 45.8023918,
+  "lon": 24.1382411,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13260852338,
+  "lat": 47.0790519,
+  "lon": 21.928221,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13260858401,
+  "lat": 47.0946456,
+  "lon": 21.9171648,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13266854615,
+  "lat": 45.00749,
+  "lon": 24.46953,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13272370001,
+  "lat": 45.20172,
+  "lon": 28.2457933,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13275684601,
+  "lat": 45.5155503,
+  "lon": 25.3691105,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13275738501,
+  "lat": 45.5166991,
+  "lon": 25.370634,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13276038682,
+  "lat": 45.7279825,
+  "lon": 21.1814374,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13276092565,
+  "lat": 45.725855,
+  "lon": 21.1783013,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13276179948,
+  "lat": 45.720942,
+  "lon": 21.1584154,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13285083256,
+  "lat": 47.2295304,
+  "lon": 22.8162685,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "check_date": "2025-11-05",
+   "covered": "yes",
+   "fee": "no",
+   "indoor": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13295077101,
+  "lat": 45.3212798,
+  "lon": 25.7354512,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Șipot Mogosoaia"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13321868238,
+  "lat": 45.8787033,
+  "lon": 22.9024669,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13325736831,
+  "lat": 45.0698145,
+  "lon": 28.3498218,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "name": "Cișmeaua Carapelit"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13340729901,
+  "lat": 47.8368588,
+  "lon": 23.5113398,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Fântâna din Tăușoare"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13340741701,
+  "lat": 47.8368593,
+  "lon": 23.511339,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Fintana din Tausoare"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13353117766,
+  "lat": 45.7302115,
+  "lon": 21.209547,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13355588324,
+  "lat": 44.4272062,
+  "lon": 24.3701682,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13355594460,
+  "lat": 44.4319317,
+  "lon": 24.3690742,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13357305801,
+  "lat": 45.7404132,
+  "lon": 22.794993,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13375685925,
+  "lat": 45.7327165,
+  "lon": 21.2003567,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13380705101,
+  "lat": 44.4238488,
+  "lon": 24.3646441,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13388738025,
+  "lat": 45.9647168,
+  "lon": 21.0945627,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13391659456,
+  "lat": 44.4376926,
+  "lon": 26.0384502,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "operator": "Parcul Tudor Vladimirescu",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13391659457,
+  "lat": 44.4363929,
+  "lon": 26.0394828,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "operator": "Parcul Tudor Vladimirescu",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13391659458,
+  "lat": 44.4354175,
+  "lon": 26.0411049,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "operator": "Parcul Tudor Vladimirescu",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392230901,
+  "lat": 44.4235867,
+  "lon": 24.3658489,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392230902,
+  "lat": 44.4229734,
+  "lon": 24.3662752,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392230903,
+  "lat": 44.4281086,
+  "lon": 24.367765,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea publică / Apă potabilă",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392230904,
+  "lat": 44.4272024,
+  "lon": 24.3701546,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea publică / Apă potabilă",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392230905,
+  "lat": 44.4262152,
+  "lon": 24.3761946,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea publică / Apă potabilă",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231002,
+  "lat": 44.4234303,
+  "lon": 24.3647225,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231101,
+  "lat": 44.4238064,
+  "lon": 24.3659229,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231201,
+  "lat": 44.4232984,
+  "lon": 24.3651573,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231202,
+  "lat": 44.4233,
+  "lon": 24.3649994,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231301,
+  "lat": 44.423837,
+  "lon": 24.3646693,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "Compania de Apa Olt",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231302,
+  "lat": 44.4308931,
+  "lon": 24.3615311,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea publică / Apă potabilă",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13392231401,
+  "lat": 44.431972,
+  "lon": 24.3690441,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea publică / Apă potabilă",
+   "operator": "CAO"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13429532594,
+  "lat": 44.5563196,
+  "lon": 23.5129138,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13433222989,
+  "lat": 45.7388935,
+  "lon": 21.1967227,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13470897677,
+  "lat": 46.9947284,
+  "lon": 26.9074911,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "fee": "no",
+   "water_source": "stream",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13484719722,
+  "lat": 44.439634,
+  "lon": 26.0507256,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "brand": "Aqua World Line",
+   "drinking_water": "yes",
+   "fountain": "drinking",
+   "indoor": "yes",
+   "operator": "Asociația Aqua World Line"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13484719723,
+  "lat": 44.4414904,
+  "lon": 26.0495336,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "brand": "Aqua World Line",
+   "drinking_water": "yes",
+   "operator": "Asociația Aqua World Line",
+   "website": "https://aquaworldline.com"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13484719724,
+  "lat": 44.4387001,
+  "lon": 26.0500136,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "brand": "Aqua World Line",
+   "drinking_water": "yes",
+   "fountain": "drinking",
+   "indoor": "yes",
+   "operator": "Asociația Aqua World Line"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13484719725,
+  "lat": 44.4407914,
+  "lon": 26.0480027,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "brand": "Aqua World Line",
+   "drinking_water": "yes",
+   "operator": "Asociația Aqua World Line"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13484719726,
+  "lat": 44.4359534,
+  "lon": 26.0472841,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "brand": "Aqua World Line",
+   "drinking_water": "yes",
+   "fee": "no",
+   "fountain": "bottle_refill",
+   "indoor": "yes",
+   "operator": "Asociația Aqua World Line",
+   "seasonal": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13517348389,
+  "lat": 45.6482409,
+  "lon": 21.6108155,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13517348390,
+  "lat": 45.6487696,
+  "lon": 21.609056,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13523580309,
+  "lat": 46.7870485,
+  "lon": 24.5906461,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Izvor Rozsas",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13526085915,
+  "lat": 44.5718962,
+  "lon": 26.0772856,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "yes",
+   "indoor": "yes",
+   "mapillary": "937113419279990",
+   "operator": "Aqua World Line",
+   "start_date": "2026-02-02",
+   "website": "https://aquaworldline.com",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13546632188,
+  "lat": 46.7920831,
+  "lon": 23.6029836,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13608800370,
+  "lat": 44.5547499,
+  "lon": 22.1252938,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13610011966,
+  "lat": 45.8271657,
+  "lon": 22.1214947,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13614478002,
+  "lat": 46.7657212,
+  "lon": 23.5915671,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13630630001,
+  "lat": 45.3536247,
+  "lon": 25.5509914,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Cișmea"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13685094404,
+  "lat": 45.8889221,
+  "lon": 22.8969876,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13686142375,
+  "lat": 45.3472688,
+  "lon": 21.7728665,
+  "tags": {
+   "amenity": "drinking_water",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13686778440,
+  "lat": 45.750151,
+  "lon": 21.2804234,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13688261004,
+  "lat": 45.7032257,
+  "lon": 21.5510737,
+  "tags": {
+   "amenity": "drinking_water",
+   "check_date": "2026-03-29",
+   "name": "Izvor natural de apa Potabilă (closed/închis)"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13688740639,
+  "lat": 46.1184042,
+  "lon": 20.7859075,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13688774073,
+  "lat": 46.1063886,
+  "lon": 20.785591,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13688774074,
+  "lat": 46.1078149,
+  "lon": 20.7856983,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13688774075,
+  "lat": 46.1126645,
+  "lon": 20.7854837,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13688774076,
+  "lat": 46.1096038,
+  "lon": 20.7857037,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13691688515,
+  "lat": 45.536018,
+  "lon": 25.2805064,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13701129465,
+  "lat": 46.5369873,
+  "lon": 22.7072831,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13701136421,
+  "lat": 46.5487392,
+  "lon": 22.710939,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13703989845,
+  "lat": 45.8173599,
+  "lon": 22.3524597,
+  "tags": {
+   "amenity": "drinking_water",
+   "drinking_water": "yes",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13711574062,
+  "lat": 46.2520461,
+  "lon": 26.7589414,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13725498587,
+  "lat": 45.8379509,
+  "lon": 26.2212633,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13728056248,
+  "lat": 44.4388862,
+  "lon": 26.0501979,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "indoor": "yes",
+   "operator": "Asociația Aqua World Line",
+   "seasonal": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13735747219,
+  "lat": 44.4371897,
+  "lon": 26.0388011,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736579278,
+  "lat": 45.1882512,
+  "lon": 24.0395977,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736688685,
+  "lat": 44.2976942,
+  "lon": 23.8165152,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736699377,
+  "lat": 45.1796243,
+  "lon": 24.0432004,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736709842,
+  "lat": 44.8704962,
+  "lon": 24.8692514,
+  "tags": {
+   "amenity": "drinking_water",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736713053,
+  "lat": 45.1693658,
+  "lon": 24.0490796,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736717182,
+  "lat": 45.1752019,
+  "lon": 24.0455944,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736721509,
+  "lat": 44.2998108,
+  "lon": 23.8121915,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736722369,
+  "lat": 45.0837958,
+  "lon": 24.308056,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13736729915,
+  "lat": 45.1773787,
+  "lon": 23.7790754,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13738179884,
+  "lat": 46.767785,
+  "lon": 23.6332105,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13796277119,
+  "lat": 44.619044,
+  "lon": 24.216442,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13796670514,
+  "lat": 45.617255,
+  "lon": 20.8545104,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13798665430,
+  "lat": 44.4298875,
+  "lon": 24.3597383,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13799211208,
+  "lat": 45.1055173,
+  "lon": 28.3049596,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13802022670,
+  "lat": 47.6701418,
+  "lon": 26.2670637,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13836220153,
+  "lat": 47.2033301,
+  "lon": 22.7154694,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13868218273,
+  "lat": 44.7237446,
+  "lon": 22.3991278,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13883595395,
+  "lat": 47.134373,
+  "lon": 23.8819733,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "nasone"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13890571749,
+  "lat": 44.4088605,
+  "lon": 26.1104261,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13891763149,
+  "lat": 44.8344358,
+  "lon": 25.2342141,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13893193560,
+  "lat": 45.7906642,
+  "lon": 21.2290157,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13894067377,
+  "lat": 44.9685715,
+  "lon": 24.9597612,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13894333279,
+  "lat": 44.9571713,
+  "lon": 24.9365488,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13894791052,
+  "lat": 44.8526231,
+  "lon": 25.0475841,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13895294579,
+  "lat": 47.147114,
+  "lon": 23.863678,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "nasone"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13897160374,
+  "lat": 45.0733993,
+  "lon": 24.5877068,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13898951781,
+  "lat": 44.9769335,
+  "lon": 21.5070857,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "cold_water": "yes",
+   "fee": "no",
+   "fountain": "water_tap",
+   "hot_water": "no",
+   "iced_water": "no",
+   "panoramax": "c1c56466-469a-4d50-9340-45bb8ad396b1",
+   "panoramax:0": "cf0aaec5-66a9-4f15-b1ad-5acdd6ad9532",
+   "room_temperature_water": "no",
+   "seasonal": "no",
+   "warm_water": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13899958446,
+  "lat": 45.0354426,
+  "lon": 24.6617907,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13905434828,
+  "lat": 44.9474879,
+  "lon": 23.4555502,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13905434830,
+  "lat": 44.9185986,
+  "lon": 23.4431368,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13906620508,
+  "lat": 44.8368791,
+  "lon": 23.263981,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13906965378,
+  "lat": 44.7266315,
+  "lon": 23.3394229,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13909894045,
+  "lat": 44.6241937,
+  "lon": 23.1065675,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13910365617,
+  "lat": 44.6276073,
+  "lon": 22.652656,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13912603501,
+  "lat": 45.3189076,
+  "lon": 26.1371742,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Ciusmea"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13916666130,
+  "lat": 47.1896808,
+  "lon": 23.2526791,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13924392476,
+  "lat": 44.9103744,
+  "lon": 23.4431264,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13943235828,
+  "lat": 45.6909885,
+  "lon": 24.7832522,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13943653727,
+  "lat": 44.4124177,
+  "lon": 26.1049239,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "dog": "yes",
+   "fee": "no",
+   "seasonal": "yes",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13945178837,
+  "lat": 45.8025776,
+  "lon": 21.2477618,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13957633944,
+  "lat": 44.9768889,
+  "lon": 22.8651812,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13970274412,
+  "lat": 47.8672231,
+  "lon": 25.6010714,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13970284899,
+  "lat": 47.8673064,
+  "lon": 25.6010556,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13970318526,
+  "lat": 44.3324578,
+  "lon": 25.7036453,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "fountain": "drinking",
+   "natural": "spring",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13973917331,
+  "lat": 47.2484542,
+  "lon": 25.4354893,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13994847801,
+  "lat": 46.0679328,
+  "lon": 23.5716588,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 13994847901,
+  "lat": 46.0682326,
+  "lon": 23.5717485,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14002134138,
+  "lat": 46.4930195,
+  "lon": 22.7883324,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14002901686,
+  "lat": 46.6977369,
+  "lon": 23.1920994,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14005050203,
+  "lat": 45.8616539,
+  "lon": 23.5808102,
+  "tags": {
+   "access": "permissive",
+   "amenity": "drinking_water",
+   "indoor": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14011128822,
+  "lat": 44.8491913,
+  "lon": 24.8457939,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14028381742,
+  "lat": 45.6397915,
+  "lon": 25.5905421,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14028470078,
+  "lat": 45.02374,
+  "lon": 22.557036,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14028489920,
+  "lat": 45.0274558,
+  "lon": 22.5473086,
+  "tags": {
+   "amenity": "drinking_water",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14028492529,
+  "lat": 45.0277302,
+  "lon": 22.5361694,
+  "tags": {
+   "amenity": "drinking_water",
+   "natural": "spring"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14029011937,
+  "lat": 44.4381853,
+  "lon": 26.0885214,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "check_date": "2026-07-19",
+   "fountain": "bubbler",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14031660497,
+  "lat": 44.4060247,
+  "lon": 26.1152336,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "dog": "no",
+   "fee": "no",
+   "man_made": "water_tap",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14041076081,
+  "lat": 44.8894065,
+  "lon": 22.4112952,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14041333341,
+  "lat": 44.4290221,
+  "lon": 24.367285,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14047413466,
+  "lat": 44.8532171,
+  "lon": 24.8520619,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "yes",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14049461913,
+  "lat": 46.1797181,
+  "lon": 24.3470178,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14052223356,
+  "lat": 47.7928638,
+  "lon": 24.0914846,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14057908601,
+  "lat": 44.4385673,
+  "lon": 26.0138741,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14061604611,
+  "lat": 45.1016892,
+  "lon": 24.3572387,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "wheelchair": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14064268301,
+  "lat": 46.7739526,
+  "lon": 23.5886096,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14064508902,
+  "lat": 46.7673209,
+  "lon": 23.5944186,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14064581401,
+  "lat": 46.7680912,
+  "lon": 23.5973945,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14064624402,
+  "lat": 46.7726345,
+  "lon": 23.5951572,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14064625801,
+  "lat": 46.7730085,
+  "lon": 23.5944708,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14067712253,
+  "lat": 44.4899659,
+  "lon": 28.4525983,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14075509305,
+  "lat": 45.7606379,
+  "lon": 21.2066544,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14076065801,
+  "lat": 46.3689184,
+  "lon": 25.3402468,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Deszkas kut"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14078926330,
+  "lat": 44.8667454,
+  "lon": 24.8775598,
+  "tags": {
+   "amenity": "drinking_water",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14079058701,
+  "lat": 44.869981,
+  "lon": 24.8728127,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14085258241,
+  "lat": 45.4700214,
+  "lon": 21.888594,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14085258242,
+  "lat": 45.4547053,
+  "lon": 21.942118,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14085258243,
+  "lat": 45.4524518,
+  "lon": 21.9443254,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14085258246,
+  "lat": 45.4362314,
+  "lon": 21.6772262,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14085258250,
+  "lat": 45.4382077,
+  "lon": 21.6837323,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14085258256,
+  "lat": 45.4439422,
+  "lon": 21.6975772,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no",
+   "wheelchair": "limited"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14087544780,
+  "lat": 45.7924769,
+  "lon": 24.1516581,
+  "tags": {
+   "amenity": "drinking_water",
+   "man_made": "water_tap"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14089244990,
+  "lat": 44.4546169,
+  "lon": 26.0551938,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "cold_water": "no",
+   "fee": "no",
+   "fountain": "bubbler",
+   "hot_water": "no",
+   "iced_water": "yes",
+   "level": "0",
+   "not:tourism:artwork": "yes",
+   "opening_hours": "24/7",
+   "room_temperature_water": "no",
+   "warm_water": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14089529022,
+  "lat": 44.4306306,
+  "lon": 26.1123368,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14089735612,
+  "lat": 46.1364032,
+  "lon": 24.8192176,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14089906377,
+  "lat": 46.2026698,
+  "lon": 23.6896132,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14090472979,
+  "lat": 44.8505101,
+  "lon": 24.8469746,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14098893835,
+  "lat": 44.868176,
+  "lon": 24.8739967,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14099244346,
+  "lat": 44.1139473,
+  "lon": 24.9868004,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14099244347,
+  "lat": 44.1141829,
+  "lon": 24.9887811,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14104905447,
+  "lat": 44.4313733,
+  "lon": 24.3671886,
+  "tags": {
+   "amenity": "drinking_water",
+   "operator": "S.C. Compania de Apă Olt S.A."
+  }
+ },
+ {
+  "type": "node",
+  "id": 14104926124,
+  "lat": 44.4273474,
+  "lon": 24.3845094,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14105350800,
+  "lat": 45.1561295,
+  "lon": 24.6742141,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14107010501,
+  "lat": 45.0302776,
+  "lon": 22.5634307,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14109301501,
+  "lat": 45.0207407,
+  "lon": 22.6851784,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14110592201,
+  "lat": 44.9790033,
+  "lon": 22.6244855,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14112010135,
+  "lat": 45.182449,
+  "lon": 28.7819481,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14112010304,
+  "lat": 45.1833772,
+  "lon": 28.7872763,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14112046060,
+  "lat": 45.1802994,
+  "lon": 28.7896179,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14114524420,
+  "lat": 45.5948727,
+  "lon": 25.5537808,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "fountain": "bubbler",
+   "opening_hours": "24/7",
+   "panoramax": "8dced412-abfd-47cb-89bb-e412ded1a7ec",
+   "seasonal": "spring;summer;autumn"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14125602440,
+  "lat": 44.6605293,
+  "lon": 22.1060439,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14128468785,
+  "lat": 44.4050422,
+  "lon": 26.1189343,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "check_date": "2026-08-27",
+   "fee": "no",
+   "man_made": "water_tap",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14128468786,
+  "lat": 44.4021542,
+  "lon": 26.1118645,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "check_date": "2026-08-27",
+   "fee": "no",
+   "man_made": "water_tap",
+   "seasonal": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14129380691,
+  "lat": 44.8558188,
+  "lon": 24.8756094,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14129380692,
+  "lat": 44.8566818,
+  "lon": 24.8736569,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14129416192,
+  "lat": 44.8582986,
+  "lon": 24.8857349,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14129416193,
+  "lat": 44.856926,
+  "lon": 24.8862214,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14129416194,
+  "lat": 44.8594753,
+  "lon": 24.8855185,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14129433716,
+  "lat": 44.8604602,
+  "lon": 24.8842094,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14133027576,
+  "lat": 45.0921779,
+  "lon": 24.3788796,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14133966066,
+  "lat": 45.2927053,
+  "lon": 23.6877033,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Drinking water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14135319811,
+  "lat": 45.6500629,
+  "lon": 21.6040031,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14148075301,
+  "lat": 45.4508776,
+  "lon": 28.0441244,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14148075401,
+  "lat": 45.4508651,
+  "lon": 28.0446827,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14159245384,
+  "lat": 45.4405178,
+  "lon": 28.0563018,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14159391201,
+  "lat": 45.4494537,
+  "lon": 28.0442434,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14159445580,
+  "lat": 45.4491116,
+  "lon": 28.0455503,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14160099310,
+  "lat": 45.4325887,
+  "lon": 28.0500888,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14162934901,
+  "lat": 45.2605505,
+  "lon": 25.6830504,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "sa.izvor.stana"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14162934902,
+  "lat": 45.2577742,
+  "lon": 25.6891839,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14169650324,
+  "lat": 46.7815884,
+  "lon": 23.680742,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14172937021,
+  "lat": 45.2691978,
+  "lon": 23.9293167,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "charge": "0",
+   "covered": "yes",
+   "fee": "yes",
+   "seasonal": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14175708088,
+  "lat": 44.1788322,
+  "lon": 28.6516829,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "operator": "RAJA",
+   "seasonal": "no",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14182399001,
+  "lat": 45.4516877,
+  "lon": 28.0515911,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14182399101,
+  "lat": 45.4524204,
+  "lon": 28.0549958,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14182416502,
+  "lat": 45.4490477,
+  "lon": 28.0443599,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14182578301,
+  "lat": 45.4421864,
+  "lon": 28.0594107,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14183602526,
+  "lat": 45.4361371,
+  "lon": 28.0555563,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14184367301,
+  "lat": 46.969759,
+  "lon": 24.6326865,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14192114940,
+  "lat": 45.6639968,
+  "lon": 25.5765332,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14197469917,
+  "lat": 44.4595577,
+  "lon": 26.0299478,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no",
+   "seasonal": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14200964231,
+  "lat": 45.4302009,
+  "lon": 28.0455184,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14206921287,
+  "lat": 45.4391712,
+  "lon": 28.0565648,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bubbler"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14214771403,
+  "lat": 45.4475184,
+  "lon": 28.052946,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14219130747,
+  "lat": 47.2203938,
+  "lon": 22.0954765,
+  "tags": {
+   "access": "yes",
+   "addr:floor": "G",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "covered": "yes",
+   "dog": "yes",
+   "fee": "no",
+   "indoor": "no",
+   "level": "0",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14222135409,
+  "lat": 45.4522939,
+  "lon": 28.0529002,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14222135410,
+  "lat": 45.4517455,
+  "lon": 28.0531751,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14235493111,
+  "lat": 46.7826801,
+  "lon": 23.6901633,
+  "tags": {
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14254511201,
+  "lat": 44.430721,
+  "lon": 26.1061125,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14263982473,
+  "lat": 45.729478,
+  "lon": 21.234506,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14277671864,
+  "lat": 46.7682826,
+  "lon": 23.5974686,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14290537128,
+  "lat": 45.1605379,
+  "lon": 22.4093757,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "seasonal": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14293138501,
+  "lat": 45.449624,
+  "lon": 28.0260881,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14296172701,
+  "lat": 44.4567534,
+  "lon": 26.0842932,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14300624165,
+  "lat": 46.7717637,
+  "lon": 23.5896644,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "bottle": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14300659193,
+  "lat": 44.451233,
+  "lon": 26.0878557,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14302752808,
+  "lat": 45.1895811,
+  "lon": 24.1131504,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14324816403,
+  "lat": 47.5691614,
+  "lon": 22.5415557,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14324827501,
+  "lat": 47.5169,
+  "lon": 22.5723283,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14338910812,
+  "lat": 45.0888509,
+  "lon": 29.0927276,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "drinking"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14365929520,
+  "lat": 45.5269401,
+  "lon": 22.1846284,
+  "tags": {
+   "access": "yes",
+   "amenity": "drinking_water",
+   "fee": "no"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14367120701,
+  "lat": 44.4318744,
+  "lon": 26.0426822,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14383782235,
+  "lat": 44.5706447,
+  "lon": 26.0784957,
+  "tags": {
+   "amenity": "drinking_water",
+   "fountain": "bottle_refill"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387726302,
+  "lat": 46.6261468,
+  "lon": 27.7279155,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740301,
+  "lat": 46.6276707,
+  "lon": 27.727412,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740302,
+  "lat": 46.6452034,
+  "lon": 27.728155,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740401,
+  "lat": 46.6297156,
+  "lon": 27.7284331,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740402,
+  "lat": 46.6446055,
+  "lon": 27.7281868,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740403,
+  "lat": 46.6384001,
+  "lon": 27.7301937,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740501,
+  "lat": 46.633643,
+  "lon": 27.7306526,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387740502,
+  "lat": 46.6350477,
+  "lon": 27.7313311,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387741001,
+  "lat": 46.626825,
+  "lon": 27.7305168,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387753001,
+  "lat": 46.6377024,
+  "lon": 27.7338987,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14387753002,
+  "lat": 46.6300969,
+  "lon": 27.7332545,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14401930501,
+  "lat": 46.5653514,
+  "lon": 26.8954069,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14410169745,
+  "lat": 45.1687296,
+  "lon": 23.934514,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14421433648,
+  "lat": 44.5706192,
+  "lon": 26.0805739,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "level": "1",
+   "nat_name": "Punct de hidratare",
+   "official_name": "Hydration Station",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14421433649,
+  "lat": 44.5705945,
+  "lon": 26.0785057,
+  "tags": {
+   "amenity": "drinking_water",
+   "bottle": "yes",
+   "fee": "no",
+   "level": "1",
+   "nat_name": "Punct de hidratare",
+   "official_name": "Hydration Station",
+   "wheelchair": "yes"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14436915092,
+  "lat": 46.4542905,
+  "lon": 25.772961,
+  "tags": {
+   "amenity": "drinking_water"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14481160433,
+  "lat": 46.9628057,
+  "lon": 27.9431865,
+  "tags": {
+   "amenity": "drinking_water",
+   "name": "Izvor Apa Minerala"
+  }
+ },
+ {
+  "type": "node",
+  "id": 14481864144,
+  "lat": 44.9418575,
+  "lon": 26.2914807,
   "tags": {
    "amenity": "drinking_water"
   }
